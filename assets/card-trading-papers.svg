@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 148" width="560" height="148" role="img" aria-label="Trading Research Papers animated card">
+  <defs>
+    <linearGradient id="tpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171307" />
+      <stop offset="100%" stop-color="#0b1120" />
+    </linearGradient>
+    <style><![CDATA[
+      .t { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
+      .m { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    ]]></style>
+  </defs>
+  <rect x="1" y="1" width="558" height="146" rx="14" fill="url(#tpBg)" stroke="#fbbf24" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="22" y="34" class="m" font-size="11" fill="#fbbf24" letter-spacing="1.2">RED-TEAM QUANT AUDITS · v1.0.0</text>
+  <text x="22" y="68" class="t" font-size="25" fill="#f8fafc">Trading Research Papers</text>
+  <text x="22" y="94" class="m" font-size="12" fill="#cbd5e1">CME NQ · ES · YM · GC (2018-2026)</text>
+  <rect x="22" y="108" width="184" height="22" rx="11" fill="#422006" stroke="#fbbf24" stroke-opacity="0.6" />
+  <text x="114" y="123" text-anchor="middle" class="m" font-size="10.5" fill="#fde68a">115 PAPERS · 12.2M BARS</text>
+
+  <!-- Equity Curve Chart -->
+  <g transform="translate(340, 24)">
+    <rect x="0" y="0" width="198" height="100" rx="10" fill="#090f1d" stroke="#1e293b" />
+    <line x1="12" y1="68" x2="186" y2="68" stroke="#334155" stroke-width="1" stroke-dasharray="3 3" />
+    <!-- Noisy / Failing Hype Curve (Red) -->
+    <path d="M 12 68 L 36 58 L 62 72 L 90 64 L 118 82 L 150 76 L 184 90" fill="none" stroke="#f43f5e" stroke-width="1.8" opacity="0.65" />
+    <!-- Audited Edge Curve (Emerald) -->
+    <path d="M 12 68 L 38 62 L 66 54 L 94 56 L 122 40 L 154 32 L 184 18" fill="none" stroke="#34d399" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="220" stroke-dashoffset="220">
+      <animate attributeName="stroke-dashoffset" values="220;0;0" dur="3s" repeatCount="indefinite" />
+    </path>
+    <circle cx="184" cy="18" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+    <text x="12" y="16" class="m" font-size="9" fill="#34d399">AUDITED EDGE</text>
+    <text x="112" y="94" class="m" font-size="9" fill="#fb7185">NOISE / HYPE</text>
+  </g>
+</svg>
