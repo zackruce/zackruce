@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Akshat Kumar Singh (@zackruce) — Open-Source Local AI Systems, Rust Engines, Android &amp; Quant Research">
+  <defs>
+    <style><![CDATA[
+  .disp { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: -0.02em; }
+  .heroTitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.03em; }
+  .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 500; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 500; }
+  .monoB { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 700; }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  .cur { animation: blink 1.05s infinite; }
+
+]]></style>
+    
+    <linearGradient id="bn_dark_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040711" />
+      <stop offset="52%" stop-color="#081022" />
+      <stop offset="100%" stop-color="#050a18" />
+    </linearGradient>
+
+    <linearGradient id="bn_dark_glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162447" stop-opacity="0.68" />
+      <stop offset="55%" stop-color="#0b1329" stop-opacity="0.54" />
+      <stop offset="100%" stop-color="#111d3a" stop-opacity="0.64" />
+    </linearGradient>
+
+    <linearGradient id="bn_dark_rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26" />
+      <stop offset="38%" stop-color="#8ec5ff" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.14" />
+    </linearGradient>
+
+    <linearGradient id="bn_dark_sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.32" />
+      <stop offset="70%" stop-color="#8ec5ff" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="bn_dark_titleGrad" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="58%" stop-color="#a8d5ff" />
+      <stop offset="100%" stop-color="#4c86ff" />
+    </linearGradient>
+
+    <radialGradient id="bn_dark_orbA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="bn_dark_orbB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="bn_dark_orbC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="bn_dark_grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#8ec5ff" stroke-width="0.8" opacity="0.06" />
+    </pattern>
+
+    <filter id="bn_dark_glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="bn_dark_shadow" x="-12%" y="-18%" width="124%" height="145%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b" />
+      <feOffset dx="0" dy="6" result="o" />
+      <feFlood flood-color="#000000" flood-opacity="0.45" result="c" />
+      <feComposite in="c" in2="o" operator="in" result="s" />
+      <feMerge>
+        <feMergeNode in="s" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <linearGradient id="bn_dark_horizonGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4c86ff" stop-opacity="0" />
+      <stop offset="35%" stop-color="#4c86ff" stop-opacity="0.55" />
+      <stop offset="68%" stop-color="#8ec5ff" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#4c86ff" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="bn_dark_clip">
+      <rect x="2" y="2" width="1196" height="356" rx="26" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bn_dark_clip)">
+    <rect x="2" y="2" width="1196" height="356" rx="26" fill="url(#bn_dark_bg)" />
+    <rect x="2" y="2" width="1196" height="356" fill="url(#bn_dark_grid)" />
+
+    <!-- Ambient Liquid Glass Caustic Orbs -->
+    <circle cx="240" cy="110" r="240" fill="url(#bn_dark_orbA)">
+      <animate attributeName="r" values="225;255;225" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="950" cy="195" r="260" fill="url(#bn_dark_orbB)">
+      <animate attributeName="r" values="240;275;240" dur="9.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="620" cy="310" r="220" fill="url(#bn_dark_orbC)" />
+
+    <!-- Subtle Arctic Prism Facets -->
+    <polygon points="0,360 190,268 380,360" fill="#102042" fill-opacity="0.34" /><polygon points="140,360 360,248 590,360" fill="#1d3566" fill-opacity="0.36" /><polygon points="620,360 850,240 1070,360" fill="#102042" fill-opacity="0.32" /><polygon points="820,360 1040,256 1200,330 1200,360" fill="#09132a" fill-opacity="0.28" />
+    <path d="M 40 296 Q 600 264 1160 296" fill="none" stroke="url(#bn_dark_horizonGlow)" stroke-width="1.6" />
+      <g>
+    <g transform="translate(1104.0, 86.0)">
+      <polygon points="0,-11 10,3 -8,9" fill="#1d3566" fill-opacity="0.58" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.9">
+        <animateTransform attributeName="transform" type="rotate" values="-8;8;-8" dur="7.0s" repeatCount="indefinite" />
+      </polygon>
+    </g>
+    <g transform="translate(1146.0, 312.0)">
+      <polygon points="0,-9 12,2 -5,10" fill="#102042" fill-opacity="0.52" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.9">
+        <animateTransform attributeName="transform" type="rotate" values="-8;8;-8" dur="8.2s" repeatCount="indefinite" />
+      </polygon>
+    </g>
+    <g transform="translate(852.0, 86.0)">
+      <polygon points="0,-8 9,3 -6,8" fill="#4c86ff" fill-opacity="0.24" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.9">
+        <animateTransform attributeName="transform" type="rotate" values="-8;8;-8" dur="6.4s" repeatCount="indefinite" />
+      </polygon>
+    </g>
+    <g transform="translate(888.0, 324.0)">
+      <polygon points="0,-8 11,1 -4,8" fill="#8ec5ff" fill-opacity="0.26" stroke="#ffffff" stroke-opacity="0.45" stroke-width="0.9">
+        <animateTransform attributeName="transform" type="rotate" values="-8;8;-8" dur="7.6s" repeatCount="indefinite" />
+      </polygon>
+    </g>
+  </g>
+
+    <!-- Top Floating Liquid Glass Header Capsule (unified-looped-v2 chrome) -->
+  <g filter="url(#bn_dark_shadow)">
+    <rect x="24.0" y="20.0" width="1152.0" height="46.0" rx="23.0" fill="url(#bn_dark_glass)" stroke="url(#bn_dark_rim)" stroke-width="1.35" />
+    <rect x="25.0" y="21.0" width="1150.0" height="44.0" rx="22.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
+    <line x1="47.0" y1="21.2" x2="1153.0" y2="21.2" stroke="url(#bn_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <g transform="translate(52.0, 43.0)">
+    <polygon points="0,-9.0 9.0,0 0,9.0 -9.0,0" fill="#4c86ff" fill-opacity="0.16" stroke="#4c86ff" stroke-width="1.6" />
+    <polygon points="0,-5.0 5.0,0 0,5.0 -5.0,0" fill="#4c86ff" fill-opacity="0.45" />
+    <circle cx="0" cy="0" r="1.8" fill="#ffffff" />
+  </g>
+    <text x="72" y="48" class="disp" font-size="14" fill="#f2f7ff" letter-spacing="1.4">AKSHAT</text>
+    <line x1="146" y1="33" x2="146" y2="53" stroke="#8ec5ff" stroke-opacity="0.22" stroke-width="1" />
+    <text x="160" y="47" class="mono" font-size="11" fill="#7c92b4" letter-spacing="1.1">00 // GITHUB PROFILE</text>
+    <text x="595" y="47" text-anchor="middle" class="mono" font-size="10.5" fill="#7c92b4" letter-spacing="1.3">RUST ENGINES  ·  LOCAL AI  ·  ANDROID  ·  QUANT</text>
+
+    <rect x="862" y="29" width="192" height="28" rx="14" fill="#0f1c38" fill-opacity="0.78" stroke="#8ec5ff" stroke-opacity="0.24" stroke-width="1" />
+    <circle cx="880" cy="43" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="893" y="47" class="monoB" font-size="10" fill="#b4c5de" letter-spacing="0.8">ONLINE · LOCAL-FIRST</text>
+
+    <rect x="1064" y="29" width="98" height="28" rx="14" fill="#4c86ff" />
+    <text x="1113" y="47" text-anchor="middle" class="monoB" font-size="10.5" fill="#ffffff" letter-spacing="0.8">@zackruce</text>
+
+    <!-- Right-Edge Slim Scroll Rail Accent (unified-looped-v2 signature) -->
+    <rect x="1174" y="96" width="4" height="196" rx="2" fill="#0c162d" opacity="0.65" />
+    <rect x="1174" y="128" width="4" height="58" rx="2" fill="#4c86ff">
+      <animate attributeName="y" values="104;214;104" dur="7s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Left Typography & Liquid Glass CLI Sheet -->
+    <text x="44" y="146" class="heroTitle" font-size="52" fill="url(#bn_dark_titleGrad)">Akshat Kumar Singh</text>
+    <text x="46" y="184" class="sub" font-size="18.5" fill="#b4c5de">
+      Rust Engines · Local AI · Android · Quant Research · Zero Subscriptions
+    </text>
+
+    <g transform="translate(44, 210)">
+      <rect x="0" y="0" width="596" height="44" rx="16" fill="#091228" fill-opacity="0.78" stroke="url(#bn_dark_rim)" stroke-width="1.25" />
+      <rect x="14" y="11" width="24" height="22" rx="7" fill="#4c86ff" fill-opacity="0.14" />
+      <text x="26" y="26" text-anchor="middle" class="monoB" font-size="12" fill="#4c86ff">&gt;_</text>
+      <text x="50" y="27" class="mono" font-size="13.5" fill="#f2f7ff">ship --fast --local-first --zero-bloat --ai-ready</text>
+      <rect x="464" y="14" width="8" height="16" rx="1.5" fill="#4c86ff" class="cur" />
+    </g>
+
+    <!-- Equalizer & Verification Strip -->
+    <rect x="44" y="316" width="5.5" height="10" rx="2.75" fill="#4c86ff" opacity="0.78"><animate attributeName="height" values="10;24;10" dur="1.10s" repeatCount="indefinite" /><animate attributeName="y" values="316;302;316" dur="1.10s" repeatCount="indefinite" /></rect><rect x="55" y="309" width="5.5" height="17" rx="2.75" fill="#8ec5ff" opacity="0.78"><animate attributeName="height" values="17;30;17" dur="1.32s" repeatCount="indefinite" /><animate attributeName="y" values="309;296;309" dur="1.32s" repeatCount="indefinite" /></rect><rect x="66" y="302" width="5.5" height="24" rx="2.75" fill="#818cf8" opacity="0.78"><animate attributeName="height" values="24;30;24" dur="1.54s" repeatCount="indefinite" /><animate attributeName="y" values="302;296;302" dur="1.54s" repeatCount="indefinite" /></rect><rect x="77" y="310" width="5.5" height="16" rx="2.75" fill="#2dd4bf" opacity="0.78"><animate attributeName="height" values="16;30;16" dur="1.76s" repeatCount="indefinite" /><animate attributeName="y" values="310;296;310" dur="1.76s" repeatCount="indefinite" /></rect><rect x="88" y="303" width="5.5" height="23" rx="2.75" fill="#4c86ff" opacity="0.78"><animate attributeName="height" values="23;30;23" dur="1.98s" repeatCount="indefinite" /><animate attributeName="y" values="303;296;303" dur="1.98s" repeatCount="indefinite" /></rect><rect x="99" y="311" width="5.5" height="15" rx="2.75" fill="#8ec5ff" opacity="0.78"><animate attributeName="height" values="15;29;15" dur="1.10s" repeatCount="indefinite" /><animate attributeName="y" values="311;297;311" dur="1.10s" repeatCount="indefinite" /></rect><rect x="110" y="304" width="5.5" height="22" rx="2.75" fill="#818cf8" opacity="0.78"><animate attributeName="height" values="22;30;22" dur="1.32s" repeatCount="indefinite" /><animate attributeName="y" values="304;296;304" dur="1.32s" repeatCount="indefinite" /></rect><rect x="121" y="312" width="5.5" height="14" rx="2.75" fill="#2dd4bf" opacity="0.78"><animate attributeName="height" values="14;28;14" dur="1.54s" repeatCount="indefinite" /><animate attributeName="y" values="312;298;312" dur="1.54s" repeatCount="indefinite" /></rect><rect x="132" y="305" width="5.5" height="21" rx="2.75" fill="#4c86ff" opacity="0.78"><animate attributeName="height" values="21;30;21" dur="1.76s" repeatCount="indefinite" /><animate attributeName="y" values="305;296;305" dur="1.76s" repeatCount="indefinite" /></rect><rect x="143" y="313" width="5.5" height="13" rx="2.75" fill="#8ec5ff" opacity="0.78"><animate attributeName="height" values="13;27;13" dur="1.98s" repeatCount="indefinite" /><animate attributeName="y" values="313;299;313" dur="1.98s" repeatCount="indefinite" /></rect><rect x="154" y="306" width="5.5" height="20" rx="2.75" fill="#818cf8" opacity="0.78"><animate attributeName="height" values="20;30;20" dur="1.10s" repeatCount="indefinite" /><animate attributeName="y" values="306;296;306" dur="1.10s" repeatCount="indefinite" /></rect><rect x="165" y="314" width="5.5" height="12" rx="2.75" fill="#2dd4bf" opacity="0.78"><animate attributeName="height" values="12;26;12" dur="1.32s" repeatCount="indefinite" /><animate attributeName="y" values="314;300;314" dur="1.32s" repeatCount="indefinite" /></rect><rect x="176" y="307" width="5.5" height="19" rx="2.75" fill="#4c86ff" opacity="0.78"><animate attributeName="height" values="19;30;19" dur="1.54s" repeatCount="indefinite" /><animate attributeName="y" values="307;296;307" dur="1.54s" repeatCount="indefinite" /></rect><rect x="187" y="315" width="5.5" height="11" rx="2.75" fill="#8ec5ff" opacity="0.78"><animate attributeName="height" values="11;25;11" dur="1.76s" repeatCount="indefinite" /><animate attributeName="y" values="315;301;315" dur="1.76s" repeatCount="indefinite" /></rect><rect x="198" y="308" width="5.5" height="18" rx="2.75" fill="#818cf8" opacity="0.78"><animate attributeName="height" values="18;30;18" dur="1.98s" repeatCount="indefinite" /><animate attributeName="y" values="308;296;308" dur="1.98s" repeatCount="indefinite" /></rect><rect x="209" y="316" width="5.5" height="10" rx="2.75" fill="#2dd4bf" opacity="0.78"><animate attributeName="height" values="10;24;10" dur="1.10s" repeatCount="indefinite" /><animate attributeName="y" values="316;302;316" dur="1.10s" repeatCount="indefinite" /></rect>
+    <text x="234" y="321" class="monoB" font-size="11" fill="#7c92b4" letter-spacing="0.9">6 OPEN-SOURCE REPOS · MIT LICENSED · AGENTS.md + llms.txt READY</text>
+
+    <!-- Right Hero: 3D Isometric Cross-Pipes Sculpture Cluster (00 // PIPE STAGE) -->
+  <g filter="url(#bn_dark_shadow)">
+    <g transform="translate(876.3, 144.3)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="6.2s" begin="0.00s" repeatCount="indefinite" />
+            <g transform="translate(0.0, 0.0)">
+      <polygon points="8.49,5.91 20.19,-10.90 3.22,-22.72 -8.49,-5.91" fill="#475569" /><line x1="3.56" y1="2.48" x2="15.27" y2="-14.33" stroke="#475569" stroke-opacity="0.62" stroke-width="2.90" stroke-linecap="round" /><g transform="translate(11.71, -16.81) rotate(-55.14)"><ellipse cx="0" cy="0" rx="7.64" ry="10.34" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.36" ry="4.55" fill="#040812" /></g>
+      <polygon points="-3.20,-9.83 -26.60,-2.23 -20.20,17.44 3.20,9.83" fill="#1e293b" /><line x1="-1.34" y1="-4.13" x2="-24.74" y2="3.47" stroke="#475569" stroke-opacity="0.62" stroke-width="2.90" stroke-linecap="round" /><g transform="translate(-23.40, 7.60) rotate(162.00)"><ellipse cx="0" cy="0" rx="6.08" ry="10.34" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.67" ry="4.55" fill="#040812" /></g>
+      <polygon points="-8.70,5.58 6.80,29.76 24.21,18.60 8.70,-5.58" fill="#0b1220" /><line x1="-3.66" y1="2.34" x2="11.84" y2="26.52" stroke="#475569" stroke-opacity="0.62" stroke-width="2.90" stroke-linecap="round" /><g transform="translate(15.50, 24.18) rotate(57.33)"><ellipse cx="0" cy="0" rx="3.40" ry="10.34" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.50" ry="4.55" fill="#040812" /></g>
+      <circle cx="0" cy="0" r="11.99" fill="#1e293b" stroke="#0b1220" stroke-width="0.9" />
+      <polygon points="8.70,-5.58 -6.80,-29.76 -24.21,-18.60 -8.70,5.58" fill="#475569" /><line x1="3.66" y1="-2.34" x2="-11.84" y2="-26.52" stroke="#475569" stroke-opacity="0.62" stroke-width="2.90" stroke-linecap="round" /><g transform="translate(-15.50, -24.18) rotate(-122.67)"><ellipse cx="0" cy="0" rx="3.40" ry="10.34" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.50" ry="4.55" fill="#040812" /></g>
+      <polygon points="3.20,9.83 26.60,2.23 20.20,-17.44 -3.20,-9.83" fill="#475569" /><line x1="1.34" y1="4.13" x2="24.74" y2="-3.47" stroke="#475569" stroke-opacity="0.62" stroke-width="2.90" stroke-linecap="round" /><g transform="translate(23.40, -7.60) rotate(-18.00)"><ellipse cx="0" cy="0" rx="6.08" ry="10.34" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.67" ry="4.55" fill="#040812" /></g>
+      <polygon points="-8.49,-5.91 -20.19,10.90 -3.22,22.72 8.49,5.91" fill="#0b1220" /><line x1="-3.56" y1="-2.48" x2="-15.27" y2="14.33" stroke="#475569" stroke-opacity="0.62" stroke-width="2.90" stroke-linecap="round" /><g transform="translate(-11.71, 16.81) rotate(124.86)"><ellipse cx="0" cy="0" rx="7.64" ry="10.34" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.36" ry="4.55" fill="#040812" /></g>
+    </g>
+      </g>
+    </g>
+    <g transform="translate(1028.0, 138.6)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,4;0,0" dur="5.8s" begin="0.35s" repeatCount="indefinite" />
+            <g transform="translate(0.0, 0.0)">
+      <polygon points="-0.36,-10.91 -23.06,-10.16 -22.34,11.66 0.36,10.91" fill="#e5eef9" /><line x1="-0.15" y1="-4.58" x2="-22.85" y2="-3.83" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.06" stroke-linecap="round" /><g transform="translate(-22.70, 0.75) rotate(178.10)"><ellipse cx="0" cy="0" rx="7.71" ry="10.91" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.39" ry="4.80" fill="#6d83a3" /></g>
+      <polygon points="-4.44,9.97 17.35,19.67 26.23,-0.27 4.44,-9.97" fill="#e5eef9" /><line x1="-1.86" y1="4.19" x2="19.93" y2="13.89" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.06" stroke-linecap="round" /><g transform="translate(21.79, 9.70) rotate(24.00)"><ellipse cx="0" cy="0" rx="7.30" ry="10.91" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.21" ry="4.80" fill="#6d83a3" /></g>
+      <polygon points="10.69,2.22 17.04,-28.37 -4.33,-32.81 -10.69,-2.22" fill="#ffffff" /><line x1="4.49" y1="0.93" x2="10.84" y2="-29.66" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.06" stroke-linecap="round" /><g transform="translate(6.35, -30.59) rotate(-78.27)"><ellipse cx="0" cy="0" rx="3.06" ry="10.91" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.34" ry="4.80" fill="#6d83a3" /></g>
+      <circle cx="0" cy="0" r="12.66" fill="#e5eef9" stroke="#b3c5df" stroke-width="0.9" />
+      <polygon points="-10.69,-2.22 -17.04,28.37 4.33,32.81 10.69,2.22" fill="#b3c5df" /><line x1="-4.49" y1="-0.93" x2="-10.84" y2="29.66" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.06" stroke-linecap="round" /><g transform="translate(-6.35, 30.59) rotate(101.73)"><ellipse cx="0" cy="0" rx="3.06" ry="10.91" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.34" ry="4.80" fill="#6d83a3" /></g>
+      <polygon points="4.44,-9.97 -17.35,-19.67 -26.23,0.27 -4.44,9.97" fill="#ffffff" /><line x1="1.86" y1="-4.19" x2="-19.93" y2="-13.89" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.06" stroke-linecap="round" /><g transform="translate(-21.79, -9.70) rotate(-156.00)"><ellipse cx="0" cy="0" rx="7.30" ry="10.91" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.21" ry="4.80" fill="#6d83a3" /></g>
+      <polygon points="0.36,10.91 23.06,10.16 22.34,-11.66 -0.36,-10.91" fill="#e5eef9" /><line x1="0.15" y1="4.58" x2="22.85" y2="3.83" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.06" stroke-linecap="round" /><g transform="translate(22.70, -0.75) rotate(-1.90)"><ellipse cx="0" cy="0" rx="7.71" ry="10.91" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.39" ry="4.80" fill="#6d83a3" /></g>
+    </g>
+      </g>
+    </g>
+    <g transform="translate(866.7, 246.1)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-3;0,0" dur="6.6s" begin="0.70s" repeatCount="indefinite" />
+            <g transform="translate(0.0, 0.0)">
+      <polygon points="10.95,-2.36 6.44,-23.31 -15.46,-18.60 -10.95,2.36" fill="#ffffff" /><line x1="4.60" y1="-0.99" x2="0.09" y2="-21.94" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(-4.51, -20.95) rotate(-102.15)"><ellipse cx="0" cy="0" rx="8.51" ry="11.20" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.74" ry="4.93" fill="#6d83a3" /></g>
+      <polygon points="-9.63,-5.72 -23.88,18.27 -4.61,29.71 9.63,5.72" fill="#b3c5df" /><line x1="-4.05" y1="-2.40" x2="-18.29" y2="21.59" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(-14.24, 23.99) rotate(120.70)"><ellipse cx="0" cy="0" rx="5.96" ry="11.20" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.62" ry="4.93" fill="#6d83a3" /></g>
+      <polygon points="-3.09,10.77 26.28,19.19 32.45,-2.35 3.09,-10.77" fill="#e5eef9" /><line x1="-1.30" y1="4.52" x2="28.07" y2="12.94" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(29.36, 8.42) rotate(16.00)"><ellipse cx="0" cy="0" rx="4.20" ry="11.20" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.85" ry="4.93" fill="#6d83a3" /></g>
+      <circle cx="0" cy="0" r="12.99" fill="#e5eef9" stroke="#b3c5df" stroke-width="0.9" />
+      <polygon points="3.09,-10.77 -26.28,-19.19 -32.45,2.35 -3.09,10.77" fill="#ffffff" /><line x1="1.30" y1="-4.52" x2="-28.07" y2="-12.94" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(-29.36, -8.42) rotate(-164.00)"><ellipse cx="0" cy="0" rx="4.20" ry="11.20" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.85" ry="4.93" fill="#6d83a3" /></g>
+      <polygon points="9.63,5.72 23.88,-18.27 4.61,-29.71 -9.63,-5.72" fill="#ffffff" /><line x1="4.05" y1="2.40" x2="18.29" y2="-21.59" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(14.24, -23.99) rotate(-59.30)"><ellipse cx="0" cy="0" rx="5.96" ry="11.20" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.62" ry="4.93" fill="#6d83a3" /></g>
+      <polygon points="-10.95,2.36 -6.44,23.31 15.46,18.60 10.95,-2.36" fill="#b3c5df" /><line x1="-4.60" y1="0.99" x2="-0.09" y2="21.94" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(4.51, 20.95) rotate(77.85)"><ellipse cx="0" cy="0" rx="8.51" ry="11.20" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.74" ry="4.93" fill="#6d83a3" /></g>
+    </g>
+      </g>
+    </g>
+    <g transform="translate(1035.6, 248.0)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,5;0,0" dur="5.4s" begin="1.05s" repeatCount="indefinite" />
+            <g transform="translate(0.0, 0.0)">
+      <polygon points="-5.49,9.10 12.26,19.80 23.23,1.59 5.49,-9.10" fill="#2563eb" /><line x1="-2.30" y1="3.82" x2="15.44" y2="14.52" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="2.98" stroke-linecap="round" /><g transform="translate(17.74, 10.70) rotate(31.08)"><ellipse cx="0" cy="0" rx="7.96" ry="10.63" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.50" ry="4.68" fill="#0b1e54" /></g>
+      <polygon points="-3.98,-9.85 -29.57,0.48 -21.61,20.19 3.98,9.85" fill="#2563eb" /><line x1="-1.67" y1="-4.14" x2="-27.26" y2="6.20" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="2.98" stroke-linecap="round" /><g transform="translate(-25.59, 10.34) rotate(158.00)"><ellipse cx="0" cy="0" rx="4.99" ry="10.63" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.20" ry="4.68" fill="#0b1e54" /></g>
+      <polygon points="10.58,-1.05 7.86,-28.54 -13.30,-26.44 -10.58,1.05" fill="#60a5fa" /><line x1="4.44" y1="-0.44" x2="1.72" y2="-27.93" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="2.98" stroke-linecap="round" /><g transform="translate(-2.72, -27.49) rotate(-95.65)"><ellipse cx="0" cy="0" rx="4.97" ry="10.63" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.19" ry="4.68" fill="#0b1e54" /></g>
+      <circle cx="0" cy="0" r="12.33" fill="#2563eb" stroke="#173ca6" stroke-width="0.9" />
+      <polygon points="-10.58,1.05 -7.86,28.54 13.30,26.44 10.58,-1.05" fill="#173ca6" /><line x1="-4.44" y1="0.44" x2="-1.72" y2="27.93" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="2.98" stroke-linecap="round" /><g transform="translate(2.72, 27.49) rotate(84.35)"><ellipse cx="0" cy="0" rx="4.97" ry="10.63" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.19" ry="4.68" fill="#0b1e54" /></g>
+      <polygon points="3.98,9.85 29.57,-0.48 21.61,-20.19 -3.98,-9.85" fill="#60a5fa" /><line x1="1.67" y1="4.14" x2="27.26" y2="-6.20" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="2.98" stroke-linecap="round" /><g transform="translate(25.59, -10.34) rotate(-22.00)"><ellipse cx="0" cy="0" rx="4.99" ry="10.63" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.20" ry="4.68" fill="#0b1e54" /></g>
+      <polygon points="5.49,-9.10 -12.26,-19.80 -23.23,-1.59 -5.49,9.10" fill="#60a5fa" /><line x1="2.30" y1="-3.82" x2="-15.44" y2="-14.52" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="2.98" stroke-linecap="round" /><g transform="translate(-17.74, -10.70) rotate(-148.92)"><ellipse cx="0" cy="0" rx="7.96" ry="10.63" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.50" ry="4.68" fill="#0b1e54" /></g>
+    </g>
+      </g>
+    </g>
+    <g transform="translate(933.9, 182.7)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="5.0s" begin="1.40s" repeatCount="indefinite" />
+            <g transform="translate(0.0, 0.0)">
+      <polygon points="13.14,1.34 15.40,-20.73 -10.89,-23.41 -13.14,-1.34" fill="#60a5fa" /><line x1="5.52" y1="0.56" x2="7.77" y2="-21.50" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="3.70" stroke-linecap="round" /><g transform="translate(2.25, -22.07) rotate(-84.17)"><ellipse cx="0" cy="0" rx="10.85" ry="13.21" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="4.77" ry="5.81" fill="#0b1e54" /></g>
+      <polygon points="-7.39,-10.95 -36.82,8.90 -22.04,30.81 7.39,10.95" fill="#173ca6" /><line x1="-3.10" y1="-4.60" x2="-32.53" y2="15.25" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="3.70" stroke-linecap="round" /><g transform="translate(-29.43, 19.85) rotate(146.00)"><ellipse cx="0" cy="0" rx="5.37" ry="13.21" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.36" ry="5.81" fill="#0b1e54" /></g>
+      <polygon points="-9.31,9.38 15.97,34.46 34.58,15.70 9.31,-9.38" fill="#173ca6" /><line x1="-3.91" y1="3.94" x2="21.37" y2="29.02" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="3.70" stroke-linecap="round" /><g transform="translate(25.28, 25.08) rotate(44.78)"><ellipse cx="0" cy="0" rx="5.29" ry="13.21" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.33" ry="5.81" fill="#0b1e54" /></g>
+      <circle cx="0" cy="0" r="15.33" fill="#2563eb" stroke="#173ca6" stroke-width="0.9" />
+      <polygon points="9.31,-9.38 -15.97,-34.46 -34.58,-15.70 -9.31,9.38" fill="#60a5fa" /><line x1="3.91" y1="-3.94" x2="-21.37" y2="-29.02" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="3.70" stroke-linecap="round" /><g transform="translate(-25.28, -25.08) rotate(-135.22)"><ellipse cx="0" cy="0" rx="5.29" ry="13.21" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.33" ry="5.81" fill="#0b1e54" /></g>
+      <polygon points="7.39,10.95 36.82,-8.90 22.04,-30.81 -7.39,-10.95" fill="#60a5fa" /><line x1="3.10" y1="4.60" x2="32.53" y2="-15.25" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="3.70" stroke-linecap="round" /><g transform="translate(29.43, -19.85) rotate(-34.00)"><ellipse cx="0" cy="0" rx="5.37" ry="13.21" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.36" ry="5.81" fill="#0b1e54" /></g>
+      <polygon points="-13.14,-1.34 -15.40,20.73 10.89,23.41 13.14,1.34" fill="#173ca6" /><line x1="-5.52" y1="-0.56" x2="-7.77" y2="21.50" stroke="#60a5fa" stroke-opacity="0.62" stroke-width="3.70" stroke-linecap="round" /><g transform="translate(-2.25, 22.07) rotate(95.83)"><ellipse cx="0" cy="0" rx="10.85" ry="13.21" fill="#3b82f6" stroke="#93c5fd" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="4.77" ry="5.81" fill="#0b1e54" /></g>
+    </g>
+      </g>
+    </g>
+    <g transform="translate(981.9, 223.0)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,4;0,0" dur="5.6s" begin="1.75s" repeatCount="indefinite" />
+            <g transform="translate(0.0, 0.0)">
+      <polygon points="-6.08,-11.08 -27.08,0.45 -14.92,22.60 6.08,11.08" fill="#e5eef9" /><line x1="-2.55" y1="-4.65" x2="-23.55" y2="6.87" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.54" stroke-linecap="round" /><g transform="translate(-21.00, 11.53) rotate(151.24)"><ellipse cx="0" cy="0" rx="9.66" ry="12.64" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="4.25" ry="5.56" fill="#6d83a3" /></g>
+      <polygon points="-3.91,12.02 26.71,21.97 34.52,-2.07 3.91,-12.02" fill="#e5eef9" /><line x1="-1.64" y1="5.05" x2="28.98" y2="15.00" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.54" stroke-linecap="round" /><g transform="translate(30.62, 9.95) rotate(18.00)"><ellipse cx="0" cy="0" rx="6.32" ry="12.64" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.78" ry="5.56" fill="#6d83a3" /></g>
+      <polygon points="12.62,0.69 14.46,-33.22 -10.78,-34.60 -12.62,-0.69" fill="#ffffff" /><line x1="5.30" y1="0.29" x2="7.14" y2="-33.62" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.54" stroke-linecap="round" /><g transform="translate(1.84, -33.91) rotate(-86.89)"><ellipse cx="0" cy="0" rx="5.14" ry="12.64" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.26" ry="5.56" fill="#6d83a3" /></g>
+      <circle cx="0" cy="0" r="14.66" fill="#e5eef9" stroke="#b3c5df" stroke-width="0.9" />
+      <polygon points="-12.62,-0.69 -14.46,33.22 10.78,34.60 12.62,0.69" fill="#b3c5df" /><line x1="-5.30" y1="-0.29" x2="-7.14" y2="33.62" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.54" stroke-linecap="round" /><g transform="translate(-1.84, 33.91) rotate(93.11)"><ellipse cx="0" cy="0" rx="5.14" ry="12.64" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.26" ry="5.56" fill="#6d83a3" /></g>
+      <polygon points="3.91,-12.02 -26.71,-21.97 -34.52,2.07 -3.91,12.02" fill="#ffffff" /><line x1="1.64" y1="-5.05" x2="-28.98" y2="-15.00" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.54" stroke-linecap="round" /><g transform="translate(-30.62, -9.95) rotate(-162.00)"><ellipse cx="0" cy="0" rx="6.32" ry="12.64" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.78" ry="5.56" fill="#6d83a3" /></g>
+      <polygon points="6.08,11.08 27.08,-0.45 14.92,-22.60 -6.08,-11.08" fill="#ffffff" /><line x1="2.55" y1="4.65" x2="23.55" y2="-6.87" stroke="#ffffff" stroke-opacity="0.62" stroke-width="3.54" stroke-linecap="round" /><g transform="translate(21.00, -11.53) rotate(-28.76)"><ellipse cx="0" cy="0" rx="9.66" ry="12.64" fill="#f4f8ff" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="4.25" ry="5.56" fill="#6d83a3" /></g>
+    </g>
+      </g>
+    </g>
+    <g transform="translate(989.6, 177.0)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-4;0,0" dur="6.0s" begin="2.10s" repeatCount="indefinite" />
+            <g transform="translate(0.0, 0.0)">
+      <polygon points="4.41,9.04 20.77,1.06 11.95,-17.02 -4.41,-9.04" fill="#dbeafe" /><line x1="1.85" y1="3.79" x2="18.21" y2="-4.19" stroke="#dbeafe" stroke-opacity="0.62" stroke-width="2.81" stroke-linecap="round" /><g transform="translate(16.36, -7.98) rotate(-26.00)"><ellipse cx="0" cy="0" rx="7.92" ry="10.05" fill="#bfdbfe" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.49" ry="4.42" fill="#2c54a8" /></g>
+      <polygon points="-0.63,-10.03 -24.55,-8.53 -23.29,11.54 0.63,10.03" fill="#93c5fd" /><line x1="-0.26" y1="-4.21" x2="-24.19" y2="-2.71" stroke="#dbeafe" stroke-opacity="0.62" stroke-width="2.81" stroke-linecap="round" /><g transform="translate(-23.92, 1.50) rotate(176.41)"><ellipse cx="0" cy="0" rx="5.89" ry="10.05" fill="#bfdbfe" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.59" ry="4.42" fill="#2c54a8" /></g>
+      <polygon points="-9.85,2.03 -3.99,30.46 15.70,26.40 9.85,-2.03" fill="#4f86eb" /><line x1="-4.14" y1="0.85" x2="1.72" y2="29.28" stroke="#dbeafe" stroke-opacity="0.62" stroke-width="2.81" stroke-linecap="round" /><g transform="translate(5.86, 28.43) rotate(78.36)"><ellipse cx="0" cy="0" rx="2.81" ry="10.05" fill="#bfdbfe" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.24" ry="4.42" fill="#2c54a8" /></g>
+      <circle cx="0" cy="0" r="11.66" fill="#93c5fd" stroke="#4f86eb" stroke-width="0.9" />
+      <polygon points="9.85,-2.03 3.99,-30.46 -15.70,-26.40 -9.85,2.03" fill="#dbeafe" /><line x1="4.14" y1="-0.85" x2="-1.72" y2="-29.28" stroke="#dbeafe" stroke-opacity="0.62" stroke-width="2.81" stroke-linecap="round" /><g transform="translate(-5.86, -28.43) rotate(-101.64)"><ellipse cx="0" cy="0" rx="2.81" ry="10.05" fill="#bfdbfe" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.24" ry="4.42" fill="#2c54a8" /></g>
+      <polygon points="0.63,10.03 24.55,8.53 23.29,-11.54 -0.63,-10.03" fill="#93c5fd" /><line x1="0.26" y1="4.21" x2="24.19" y2="2.71" stroke="#dbeafe" stroke-opacity="0.62" stroke-width="2.81" stroke-linecap="round" /><g transform="translate(23.92, -1.50) rotate(-3.59)"><ellipse cx="0" cy="0" rx="5.89" ry="10.05" fill="#bfdbfe" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="2.59" ry="4.42" fill="#2c54a8" /></g>
+      <polygon points="-4.41,-9.04 -20.77,-1.06 -11.95,17.02 4.41,9.04" fill="#93c5fd" /><line x1="-1.85" y1="-3.79" x2="-18.21" y2="4.19" stroke="#dbeafe" stroke-opacity="0.62" stroke-width="2.81" stroke-linecap="round" /><g transform="translate(-16.36, 7.98) rotate(154.00)"><ellipse cx="0" cy="0" rx="7.92" ry="10.05" fill="#bfdbfe" stroke="#ffffff" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.49" ry="4.42" fill="#2c54a8" /></g>
+    </g>
+      </g>
+    </g>
+    <g transform="translate(930.0, 234.6)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,3;0,0" dur="6.4s" begin="2.45s" repeatCount="indefinite" />
+            <g transform="translate(0.0, 0.0)">
+      <polygon points="7.92,7.92 24.23,-8.37 8.39,-24.22 -7.92,-7.92" fill="#475569" /><line x1="3.33" y1="3.33" x2="19.63" y2="-12.97" stroke="#475569" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(16.31, -16.30) rotate(-44.98)"><ellipse cx="0" cy="0" rx="8.00" ry="11.20" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.52" ry="4.93" fill="#040812" /></g>
+      <polygon points="-10.87,-2.72 -17.00,21.75 4.74,27.19 10.87,2.72" fill="#0b1220" /><line x1="-4.56" y1="-1.14" x2="-10.69" y2="23.33" stroke="#475569" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(-6.13, 24.47) rotate(104.06)"><ellipse cx="0" cy="0" rx="7.21" ry="11.20" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.17" ry="4.93" fill="#040812" /></g>
+      <polygon points="5.26,-9.89 -22.70,-24.76 -33.22,-4.98 -5.26,9.89" fill="#475569" /><line x1="2.21" y1="-4.15" x2="-25.75" y2="-19.02" stroke="#475569" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(-27.96, -14.87) rotate(-152.00)"><ellipse cx="0" cy="0" rx="3.14" ry="11.20" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.38" ry="4.93" fill="#040812" /></g>
+      <circle cx="0" cy="0" r="12.99" fill="#1e293b" stroke="#0b1220" stroke-width="0.9" />
+      <polygon points="-5.26,9.89 22.70,24.76 33.22,4.98 5.26,-9.89" fill="#0b1220" /><line x1="-2.21" y1="4.15" x2="25.75" y2="19.02" stroke="#475569" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(27.96, 14.87) rotate(28.00)"><ellipse cx="0" cy="0" rx="3.14" ry="11.20" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="1.38" ry="4.93" fill="#040812" /></g>
+      <polygon points="10.87,2.72 17.00,-21.75 -4.74,-27.19 -10.87,-2.72" fill="#475569" /><line x1="4.56" y1="1.14" x2="10.69" y2="-23.33" stroke="#475569" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(6.13, -24.47) rotate(-75.94)"><ellipse cx="0" cy="0" rx="7.21" ry="11.20" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.17" ry="4.93" fill="#040812" /></g>
+      <polygon points="-7.92,-7.92 -24.23,8.37 -8.39,24.22 7.92,7.92" fill="#0b1220" /><line x1="-3.33" y1="-3.33" x2="-19.63" y2="12.97" stroke="#475569" stroke-opacity="0.62" stroke-width="3.14" stroke-linecap="round" /><g transform="translate(-16.31, 16.30) rotate(135.02)"><ellipse cx="0" cy="0" rx="8.00" ry="11.20" fill="#334155" stroke="#64748b" stroke-opacity="0.72" stroke-width="1.0" /><ellipse cx="0" cy="0" rx="3.52" ry="4.93" fill="#040812" /></g>
+    </g>
+      </g>
+    </g>
+  </g>
+  </g>
+
+  <rect x="2" y="2" width="1196" height="356" rx="26" fill="none" stroke="url(#bn_dark_rim)" stroke-width="1.6" />
+</svg>

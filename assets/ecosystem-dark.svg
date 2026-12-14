@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 372" width="1200" height="372" role="img" aria-label="Local-First Ecosystem Architecture Map">
+  <defs>
+    <style><![CDATA[
+  .disp { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: -0.02em; }
+  .heroTitle { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 800; letter-spacing: -0.03em; }
+  .sub { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 500; }
+  .mono { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 500; }
+  .monoB { font-family: 'IBM Plex Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 700; }
+  @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+  .cur { animation: blink 1.05s infinite; }
+
+]]></style>
+    
+    <linearGradient id="eco_dark_bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040711" />
+      <stop offset="52%" stop-color="#081022" />
+      <stop offset="100%" stop-color="#050a18" />
+    </linearGradient>
+
+    <linearGradient id="eco_dark_glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162447" stop-opacity="0.68" />
+      <stop offset="55%" stop-color="#0b1329" stop-opacity="0.54" />
+      <stop offset="100%" stop-color="#111d3a" stop-opacity="0.64" />
+    </linearGradient>
+
+    <linearGradient id="eco_dark_rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.26" />
+      <stop offset="38%" stop-color="#8ec5ff" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.14" />
+    </linearGradient>
+
+    <linearGradient id="eco_dark_sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.32" />
+      <stop offset="70%" stop-color="#8ec5ff" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="eco_dark_titleGrad" x1="0%" y1="0%" x2="100%" y2="20%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="58%" stop-color="#a8d5ff" />
+      <stop offset="100%" stop-color="#4c86ff" />
+    </linearGradient>
+
+    <radialGradient id="eco_dark_orbA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="eco_dark_orbB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="eco_dark_orbC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="eco_dark_grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#8ec5ff" stroke-width="0.8" opacity="0.06" />
+    </pattern>
+
+    <filter id="eco_dark_glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="eco_dark_shadow" x="-12%" y="-18%" width="124%" height="145%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b" />
+      <feOffset dx="0" dy="6" result="o" />
+      <feFlood flood-color="#000000" flood-opacity="0.45" result="c" />
+      <feComposite in="c" in2="o" operator="in" result="s" />
+      <feMerge>
+        <feMergeNode in="s" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="eco_dark_clip">
+      <rect x="2" y="2" width="1196" height="368" rx="22" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#eco_dark_clip)">
+    <rect x="2" y="2" width="1196" height="368" rx="22" fill="url(#eco_dark_bg)" />
+    <rect x="2" y="2" width="1196" height="368" fill="url(#eco_dark_grid)" />
+    <circle cx="600" cy="190" r="200" fill="url(#eco_dark_orbA)" />
+    <circle cx="240" cy="190" r="170" fill="url(#eco_dark_orbB)" />
+    <circle cx="960" cy="190" r="170" fill="url(#eco_dark_orbC)" />
+
+    <text x="184" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="#7c92b4" letter-spacing="1.2">CREATE · VOICE · BRIDGE</text>
+    <text x="600" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="#4c86ff" letter-spacing="1.4">04 // ECOSYSTEM ARCHITECTURE</text>
+    <text x="1016" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="#7c92b4" letter-spacing="1.2">AFFECT · EFFICIENCY · QUANT</text>
+
+    <circle cx="600" cy="190" r="82" fill="none" stroke="#4c86ff" stroke-width="1.3" opacity="0.42">
+      <animate attributeName="r" values="80;122;80" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="600" cy="190" r="98" fill="none" stroke="#8ec5ff" stroke-width="1" stroke-dasharray="4 6" opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0 600 190" to="360 600 190" dur="26s" repeatCount="indefinite" />
+    </circle>
+
+    <path d="M 334 78 C 436 78, 454 190, 505 190" fill="none" stroke="#fb923c" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
+    <circle r="4.5" fill="#fb923c"><animateMotion dur="2.6s" repeatCount="indefinite" path="M 334 78 C 436 78, 454 190, 505 190" /></circle>
+    <circle r="3" fill="#4c86ff" opacity="0.8"><animateMotion dur="2.6s" begin="1.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M 334 78 C 436 78, 454 190, 505 190" /></circle>
+    <path d="M 334 190 L 505 190" fill="none" stroke="#34d399" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
+    <circle r="4.5" fill="#34d399"><animateMotion dur="2.1s" repeatCount="indefinite" path="M 334 190 L 505 190" /></circle>
+    <circle r="3" fill="#4c86ff" opacity="0.8"><animateMotion dur="2.1s" begin="1.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M 334 190 L 505 190" /></circle>
+    <path d="M 334 302 C 436 302, 454 190, 505 190" fill="none" stroke="#8ec5ff" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
+    <circle r="4.5" fill="#8ec5ff"><animateMotion dur="2.9s" repeatCount="indefinite" path="M 334 302 C 436 302, 454 190, 505 190" /></circle>
+    <circle r="3" fill="#4c86ff" opacity="0.8"><animateMotion dur="2.9s" begin="1.1s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M 334 302 C 436 302, 454 190, 505 190" /></circle>
+    <path d="M 695 190 C 746 190, 764 78, 866 78" fill="none" stroke="#c084fc" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
+    <circle r="4.5" fill="#c084fc"><animateMotion dur="2.7s" repeatCount="indefinite" path="M 695 190 C 746 190, 764 78, 866 78" /></circle>
+    <circle r="3" fill="#4c86ff" opacity="0.8"><animateMotion dur="2.7s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M 695 190 C 746 190, 764 78, 866 78" /></circle>
+    <path d="M 695 190 L 866 190" fill="none" stroke="#4c86ff" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
+    <circle r="4.5" fill="#4c86ff"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 695 190 L 866 190" /></circle>
+    <circle r="3" fill="#4c86ff" opacity="0.8"><animateMotion dur="2.2s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M 695 190 L 866 190" /></circle>
+    <path d="M 695 190 C 746 190, 764 302, 866 302" fill="none" stroke="#fbbf24" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
+    <circle r="4.5" fill="#fbbf24"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 695 190 C 746 190, 764 302, 866 302" /></circle>
+    <circle r="3" fill="#4c86ff" opacity="0.8"><animateMotion dur="3.0s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M 695 190 C 746 190, 764 302, 866 302" /></circle>
+
+    <!-- Center Liquid Glass Core -->
+  <g filter="url(#eco_dark_shadow)">
+    <rect x="505.0" y="124.0" width="190.0" height="132.0" rx="22.0" fill="url(#eco_dark_glass)" stroke="url(#eco_dark_rim)" stroke-width="1.35" />
+    <rect x="506.0" y="125.0" width="188.0" height="130.0" rx="21.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
+    <line x1="527.0" y1="125.2" x2="673.0" y2="125.2" stroke="url(#eco_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
+  </g>
+  <g transform="translate(600.0, 146.0)">
+    <polygon points="0,-7.5 7.5,0 0,7.5 -7.5,0" fill="#4c86ff" fill-opacity="0.16" stroke="#4c86ff" stroke-width="1.6" />
+    <polygon points="0,-4.2 4.2,0 0,4.2 -4.2,0" fill="#4c86ff" fill-opacity="0.45" />
+    <circle cx="0" cy="0" r="1.8" fill="#ffffff" />
+  </g>
+    <text x="600" y="172" text-anchor="middle" class="monoB" font-size="10.5" fill="#4c86ff" letter-spacing="1.1">YOUR HARDWARE</text>
+    <text x="600" y="198" text-anchor="middle" class="heroTitle" font-size="20" fill="#f2f7ff">Local-First</text>
+    <text x="600" y="220" text-anchor="middle" class="heroTitle" font-size="19" fill="#8ec5ff">AI Core</text>
+    <text x="600" y="241" text-anchor="middle" class="mono" font-size="10.5" fill="#7c92b4">PC · Android · VM</text>
+
+  <g filter="url(#eco_dark_shadow)">
+    <rect x="34.0" y="44.0" width="300.0" height="70.0" rx="16.0" fill="url(#eco_dark_glass)" stroke="url(#eco_dark_rim)" stroke-width="1.35" />
+    <rect x="35.0" y="45.0" width="298.0" height="68.0" rx="15.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
+    <line x1="50.0" y1="45.2" x2="318.0" y2="45.2" stroke="url(#eco_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="52.0" y="44.8" width="84.0" height="2.5" rx="1.25" fill="#fb923c" opacity="0.92" />
+  </g>
+    <rect x="44" y="60" width="4" height="38" rx="2" fill="#fb923c" />
+    <text x="60" y="75" class="disp" font-size="16" fill="#f2f7ff">FxckStudio</text>
+    <text x="60" y="96" class="sub" font-size="12" fill="#b4c5de">9:16 Shorts · 32 MCP Tools</text>
+    <circle cx="316" cy="79" r="4" fill="#fb923c"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" /></circle>
+  <g filter="url(#eco_dark_shadow)">
+    <rect x="34.0" y="156.0" width="300.0" height="70.0" rx="16.0" fill="url(#eco_dark_glass)" stroke="url(#eco_dark_rim)" stroke-width="1.35" />
+    <rect x="35.0" y="157.0" width="298.0" height="68.0" rx="15.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
+    <line x1="50.0" y1="157.2" x2="318.0" y2="157.2" stroke="url(#eco_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="52.0" y="156.8" width="84.0" height="2.5" rx="1.25" fill="#34d399" opacity="0.92" />
+  </g>
+    <rect x="44" y="172" width="4" height="38" rx="2" fill="#34d399" />
+    <text x="60" y="187" class="disp" font-size="16" fill="#f2f7ff">FxckFlow</text>
+    <text x="60" y="208" class="sub" font-size="12" fill="#b4c5de">Android Voice · Rust JNI · $0/mo</text>
+    <circle cx="316" cy="191" r="4" fill="#34d399"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" /></circle>
+  <g filter="url(#eco_dark_shadow)">
+    <rect x="34.0" y="268.0" width="300.0" height="70.0" rx="16.0" fill="url(#eco_dark_glass)" stroke="url(#eco_dark_rim)" stroke-width="1.35" />
+    <rect x="35.0" y="269.0" width="298.0" height="68.0" rx="15.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
+    <line x1="50.0" y1="269.2" x2="318.0" y2="269.2" stroke="url(#eco_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="52.0" y="268.8" width="84.0" height="2.5" rx="1.25" fill="#8ec5ff" opacity="0.92" />
+  </g>
+    <rect x="44" y="284" width="4" height="38" rx="2" fill="#8ec5ff" />
+    <text x="60" y="299" class="disp" font-size="16" fill="#f2f7ff">FxckMcp</text>
+    <text x="60" y="320" class="sub" font-size="12" fill="#b4c5de">Web AI -&gt; PC Bridge · 1,791 req/s</text>
+    <circle cx="316" cy="303" r="4" fill="#8ec5ff"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" /></circle>
+  <g filter="url(#eco_dark_shadow)">
+    <rect x="866.0" y="44.0" width="300.0" height="70.0" rx="16.0" fill="url(#eco_dark_glass)" stroke="url(#eco_dark_rim)" stroke-width="1.35" />
+    <rect x="867.0" y="45.0" width="298.0" height="68.0" rx="15.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
+    <line x1="882.0" y1="45.2" x2="1150.0" y2="45.2" stroke="url(#eco_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="884.0" y="44.8" width="84.0" height="2.5" rx="1.25" fill="#c084fc" opacity="0.92" />
+  </g>
+    <rect x="1152" y="60" width="4" height="38" rx="2" fill="#c084fc" />
+    <text x="892" y="75" class="disp" font-size="16" fill="#f2f7ff">Erza's Heart</text>
+    <text x="892" y="96" class="sub" font-size="12" fill="#b4c5de">Affective Rust Core + Music DSP</text>
+    <circle cx="880" cy="79" r="4" fill="#c084fc"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" /></circle>
+  <g filter="url(#eco_dark_shadow)">
+    <rect x="866.0" y="156.0" width="300.0" height="70.0" rx="16.0" fill="url(#eco_dark_glass)" stroke="url(#eco_dark_rim)" stroke-width="1.35" />
+    <rect x="867.0" y="157.0" width="298.0" height="68.0" rx="15.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
+    <line x1="882.0" y1="157.2" x2="1150.0" y2="157.2" stroke="url(#eco_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="884.0" y="156.8" width="84.0" height="2.5" rx="1.25" fill="#4c86ff" opacity="0.92" />
+  </g>
+    <rect x="1152" y="172" width="4" height="38" rx="2" fill="#4c86ff" />
+    <text x="892" y="187" class="disp" font-size="16" fill="#f2f7ff">Token Guard</text>
+    <text x="892" y="208" class="sub" font-size="12" fill="#b4c5de">5-Layer Pipeline · 4.15x Savings</text>
+    <circle cx="880" cy="191" r="4" fill="#4c86ff"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" /></circle>
+  <g filter="url(#eco_dark_shadow)">
+    <rect x="866.0" y="268.0" width="300.0" height="70.0" rx="16.0" fill="url(#eco_dark_glass)" stroke="url(#eco_dark_rim)" stroke-width="1.35" />
+    <rect x="867.0" y="269.0" width="298.0" height="68.0" rx="15.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
+    <line x1="882.0" y1="269.2" x2="1150.0" y2="269.2" stroke="url(#eco_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
+    <rect x="884.0" y="268.8" width="84.0" height="2.5" rx="1.25" fill="#fbbf24" opacity="0.92" />
+  </g>
+    <rect x="1152" y="284" width="4" height="38" rx="2" fill="#fbbf24" />
+    <text x="892" y="299" class="disp" font-size="16" fill="#f2f7ff">Quant Papers</text>
+    <text x="892" y="320" class="sub" font-size="12" fill="#b4c5de">115 CME Futures Red-Team Audits</text>
+    <circle cx="880" cy="303" r="4" fill="#fbbf24"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" /></circle>
+  </g>
+  <rect x="2" y="2" width="1196" height="368" rx="22" fill="none" stroke="url(#eco_dark_rim)" stroke-width="1.5" />
+</svg>

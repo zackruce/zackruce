@@ -33,12 +33,12 @@ jobs:
 
       - name: Commit and push if star counts changed
         run: |
-          if git diff --quiet assets/stars.svg; then
-            echo "No changes in assets/stars.svg — skipping commit."
+          if git diff --quiet assets/stars.svg assets/stars-dark.svg; then
+            echo "No changes in assets/stars*.svg — skipping commit."
             exit 0
           fi
           git config user.name "zackruce"
           git config user.email "297763018+zackruce@users.noreply.github.com"
-          git add assets/stars.svg
+          git add assets/stars.svg assets/stars-dark.svg
           git commit -m "chore(stars): refresh live GitHub stars showcase"
           git push origin HEAD:main
