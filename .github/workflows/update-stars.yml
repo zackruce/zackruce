@@ -1,0 +1,44 @@
+name: Update Total GitHub Stars Showcase
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stars-showcase
+  cancel-in-progress: true
+
+jobs:
+  update-stars:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate animated stars showcase SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: zackruce
+          STARS_SVG_OUTPUT: assets/stars.svg
+        run: python .github/scripts/generate_stars_svg.py
+
+      - name: Commit and push if star counts changed
+        run: |
+          if git diff --quiet assets/stars.svg; then
+            echo "No changes in assets/stars.svg — skipping commit."
+            exit 0
+          fi
+          git config user.name "zackruce"
+          git config user.email "297763018+zackruce@users.noreply.github.com"
+          git add assets/stars.svg
+          git commit -m "chore(stars): refresh live GitHub stars showcase"
+          git push origin HEAD:main

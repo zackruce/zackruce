@@ -13,6 +13,12 @@
 
 <img src="assets/highlights.svg" alt="Verified Benchmarks: 4.15x Token Savings, 1,791 req/s FxckMcp, ~3.9 MB FxckStudio, ~629 KiB Erza's Heart VM, $0/mo FxckFlow, 115 Audited Quant Papers" width="100%" />
 
+<br />
+
+<a href="https://github.com/zackruce?tab=repositories&amp;sort=stargazers">
+  <img src="assets/stars.svg" alt="Total GitHub Stars Showcase for @zackruce - auto-updated live via GitHub Actions" width="100%" />
+</a>
+
 </div>
 
 ---
