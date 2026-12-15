@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-label="zackruce Total GitHub Stars Showcase: 35 total stars across 9 public repositories">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 336" width="1200" height="336" role="img" aria-label="zackruce Total GitHub Stars Showcase: 37 total stars across 9 public repositories">
   <defs>
     <style><![CDATA[
   .disp { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: -0.02em; }
@@ -174,7 +174,7 @@
         </g>
       </g>
 
-      <text x="198.0" y="232" text-anchor="middle" class="heroTitle" font-size="54" fill="url(#st_dark_titleGrad)">35</text>
+      <text x="198.0" y="232" text-anchor="middle" class="heroTitle" font-size="54" fill="url(#st_dark_titleGrad)">37</text>
       <text x="198.0" y="253" text-anchor="middle" class="monoB" font-size="11.5" fill="#4c86ff" letter-spacing="2.2">TOTAL GITHUB STARS</text>
 
       <rect x="34" y="272" width="154" height="28" rx="14" fill="#0f1c38" fill-opacity="0.78" stroke="#8ec5ff" stroke-opacity="0.24" stroke-width="1" />
@@ -240,12 +240,12 @@
       <text x="504.8" y="245.6" text-anchor="middle" class="mono" font-size="9" fill="#b4c5de">fxckflow (3)</text>
     </g>
     <g>
-      <circle cx="458.3" cy="185.5" r="11.8" fill="#60a5fa" opacity="0.14">
-        <animate attributeName="r" values="9.8;14.8;9.8" dur="4.6s" repeatCount="indefinite" />
+      <circle cx="458.3" cy="185.5" r="12.5" fill="#60a5fa" opacity="0.14">
+        <animate attributeName="r" values="10.5;15.5;10.5" dur="4.6s" repeatCount="indefinite" />
       </circle>
-      <circle cx="458.3" cy="185.5" r="5.8" fill="#0c152c" stroke="#60a5fa" stroke-width="2" />
-      <circle cx="458.3" cy="185.5" r="2.4" fill="#60a5fa" />
-      <text x="458.3" y="204.3" text-anchor="middle" class="mono" font-size="9" fill="#b4c5de">fxckmcp (1)</text>
+      <circle cx="458.3" cy="185.5" r="6.5" fill="#0c152c" stroke="#60a5fa" stroke-width="2" />
+      <circle cx="458.3" cy="185.5" r="2.7" fill="#60a5fa" />
+      <text x="458.3" y="204.9" text-anchor="middle" class="mono" font-size="9" fill="#b4c5de">fxckmcp (3)</text>
     </g>
       <text x="523" y="306" text-anchor="middle" class="mono" font-size="9.5" fill="#7c92b4">@zackruce &#183; 9 public repos</text>
     </g>
@@ -260,7 +260,7 @@
       <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" begin="0.00s" repeatCount="indefinite" />
     </circle>
     <text x="16" y="12" class="disp" font-size="12.5" fill="#f2f7ff">antigravity-token-guard</text>
-    <text x="404" y="12" text-anchor="end" class="mono" font-size="10.5" fill="#7c92b4">66% &#183; 3 forks</text>
+    <text x="404" y="12" text-anchor="end" class="mono" font-size="10.5" fill="#7c92b4">62% &#183; 3 forks</text>
     <text x="456" y="12" text-anchor="end" class="monoB" font-size="12.5" fill="#fbbf24">&#9733; 23</text>
     <rect x="0" y="20" width="456" height="8" rx="4" fill="#0c162d" stroke="#1e3156" stroke-width="0.9" />
     <rect x="0" y="20" width="456.0" height="8" rx="4" fill="url(#st_dark_bar0)">
@@ -308,7 +308,7 @@
       <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" begin="0.42s" repeatCount="indefinite" />
     </circle>
     <text x="16" y="12" class="disp" font-size="12.5" fill="#f2f7ff">fxckflow</text>
-    <text x="404" y="12" text-anchor="end" class="mono" font-size="10.5" fill="#7c92b4">9%</text>
+    <text x="404" y="12" text-anchor="end" class="mono" font-size="10.5" fill="#7c92b4">8%</text>
     <text x="456" y="12" text-anchor="end" class="monoB" font-size="12.5" fill="#fbbf24">&#9733; 3</text>
     <rect x="0" y="20" width="456" height="8" rx="4" fill="#0c162d" stroke="#1e3156" stroke-width="0.9" />
     <rect x="0" y="20" width="59.5" height="8" rx="4" fill="url(#st_dark_bar3)">
@@ -324,14 +324,14 @@
       <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" begin="0.56s" repeatCount="indefinite" />
     </circle>
     <text x="16" y="12" class="disp" font-size="12.5" fill="#f2f7ff">fxckmcp</text>
-    <text x="404" y="12" text-anchor="end" class="mono" font-size="10.5" fill="#7c92b4">3%</text>
-    <text x="456" y="12" text-anchor="end" class="monoB" font-size="12.5" fill="#fbbf24">&#9733; 1</text>
+    <text x="404" y="12" text-anchor="end" class="mono" font-size="10.5" fill="#7c92b4">8%</text>
+    <text x="456" y="12" text-anchor="end" class="monoB" font-size="12.5" fill="#fbbf24">&#9733; 3</text>
     <rect x="0" y="20" width="456" height="8" rx="4" fill="#0c162d" stroke="#1e3156" stroke-width="0.9" />
-    <rect x="0" y="20" width="24.0" height="8" rx="4" fill="url(#st_dark_bar4)">
-      <animate attributeName="width" values="14;24.0" dur="1.6s" begin="0.56s" fill="freeze" />
+    <rect x="0" y="20" width="59.5" height="8" rx="4" fill="url(#st_dark_bar4)">
+      <animate attributeName="width" values="14;59.5" dur="1.6s" begin="0.56s" fill="freeze" />
     </rect>
     <rect x="0" y="20" width="26" height="8" rx="4" fill="#ffffff" opacity="0.42">
-      <animate attributeName="x" values="0;0.0;0" dur="4.20s" begin="0.56s" repeatCount="indefinite" />
+      <animate attributeName="x" values="0;33.5;0" dur="4.20s" begin="0.56s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0;0.48;0" dur="4.20s" begin="0.56s" repeatCount="indefinite" />
     </rect>
   </g>
