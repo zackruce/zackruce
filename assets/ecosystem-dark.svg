@@ -92,7 +92,7 @@
 
     <text x="184" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="#7c92b4" letter-spacing="1.2">CREATE · VOICE · BRIDGE</text>
     <text x="600" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="#4c86ff" letter-spacing="1.4">04 // ECOSYSTEM ARCHITECTURE</text>
-    <text x="1016" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="#7c92b4" letter-spacing="1.2">AFFECT · EFFICIENCY · QUANT</text>
+    <text x="1016" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="#7c92b4" letter-spacing="1.2">AFFECT · EFFICIENCY · PRIVACY</text>
 
     <circle cx="600" cy="190" r="82" fill="none" stroke="#4c86ff" stroke-width="1.3" opacity="0.42">
       <animate attributeName="r" values="80;122;80" dur="4s" repeatCount="indefinite" />
@@ -117,8 +117,8 @@
     <path d="M 695 190 L 866 190" fill="none" stroke="#4c86ff" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
     <circle r="4.5" fill="#4c86ff"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 695 190 L 866 190" /></circle>
     <circle r="3" fill="#4c86ff" opacity="0.8"><animateMotion dur="2.2s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M 695 190 L 866 190" /></circle>
-    <path d="M 695 190 C 746 190, 764 302, 866 302" fill="none" stroke="#fbbf24" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
-    <circle r="4.5" fill="#fbbf24"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 695 190 C 746 190, 764 302, 866 302" /></circle>
+    <path d="M 695 190 C 746 190, 764 302, 866 302" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-opacity="0.38" stroke-dasharray="5 5" />
+    <circle r="4.5" fill="#2dd4bf"><animateMotion dur="3.0s" repeatCount="indefinite" path="M 695 190 C 746 190, 764 302, 866 302" /></circle>
     <circle r="3" fill="#4c86ff" opacity="0.8"><animateMotion dur="3.0s" begin="1.2s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M 695 190 C 746 190, 764 302, 866 302" /></circle>
 
     <!-- Center Liquid Glass Core -->
@@ -191,12 +191,12 @@
     <rect x="866.0" y="268.0" width="300.0" height="70.0" rx="16.0" fill="url(#eco_dark_glass)" stroke="url(#eco_dark_rim)" stroke-width="1.35" />
     <rect x="867.0" y="269.0" width="298.0" height="68.0" rx="15.0" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="0.8" />
     <line x1="882.0" y1="269.2" x2="1150.0" y2="269.2" stroke="url(#eco_dark_sheen)" stroke-width="1.6" stroke-linecap="round" />
-    <rect x="884.0" y="268.8" width="84.0" height="2.5" rx="1.25" fill="#fbbf24" opacity="0.92" />
+    <rect x="884.0" y="268.8" width="84.0" height="2.5" rx="1.25" fill="#2dd4bf" opacity="0.92" />
   </g>
-    <rect x="1152" y="284" width="4" height="38" rx="2" fill="#fbbf24" />
-    <text x="892" y="299" class="disp" font-size="16" fill="#f2f7ff">Quant Papers</text>
-    <text x="892" y="320" class="sub" font-size="12" fill="#b4c5de">115 CME Futures Red-Team Audits</text>
-    <circle cx="880" cy="303" r="4" fill="#fbbf24"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" /></circle>
+    <rect x="1152" y="284" width="4" height="38" rx="2" fill="#2dd4bf" />
+    <text x="892" y="299" class="disp" font-size="16" fill="#f2f7ff">FxckPrivicy Guard</text>
+    <text x="892" y="320" class="sub" font-size="12" fill="#b4c5de">27.5K Sites · 1,346 Brokers · Local</text>
+    <circle cx="880" cy="303" r="4" fill="#2dd4bf"><animate attributeName="opacity" values="0.35;1;0.35" dur="2s" repeatCount="indefinite" /></circle>
   </g>
   <rect x="2" y="2" width="1196" height="368" rx="22" fill="none" stroke="url(#eco_dark_rim)" stroke-width="1.5" />
 </svg>

@@ -95,7 +95,7 @@
   </g>
 
     <!-- Left Content -->
-    <text x="24" y="36" class="monoB" font-size="10.5" fill="#fb923c" letter-spacing="1.15">RUST VIDEO ENGINE · v2.0.0</text>
+    <text x="24" y="36" class="monoB" font-size="10.5" fill="#fb923c" letter-spacing="1.15">RUST VIDEO ENGINE · v2.2.0</text>
     <text x="24" y="72" class="heroTitle" font-size="26" fill="#f2f7ff">FxckStudio</text>
     <text x="24" y="98" class="mono" font-size="11.5" fill="#b4c5de">~3.9 MB binary · 32 MCP tools</text>
     <rect x="24" y="114" width="180" height="24" rx="12" fill="#2a1205" stroke="#fb923c" stroke-opacity="0.45" stroke-width="1" />

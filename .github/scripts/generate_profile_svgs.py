@@ -54,7 +54,7 @@ def _banner_svg(p: ThemePalette) -> str:
 
     # Header chrome pills matching unified-looped-v2 top navbar
     cli_fill = "#ffffff" if p.mode == "light" else "#091228"
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Akshat Kumar Singh (@zackruce) — Open-Source Local AI Systems, Rust Engines, Android &amp; Quant Research">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="Akshat Kumar Singh (@zackruce) — Open-Source Local AI Systems, Rust Engines, Android &amp; Privacy Tools">
   <defs>
     {shared_font_css()}
     {shared_defs(p, uid, grid_step=36)}
@@ -93,7 +93,7 @@ def _banner_svg(p: ThemePalette) -> str:
     <text x="72" y="48" class="disp" font-size="14" fill="{p.ink_primary}" letter-spacing="1.4">AKSHAT</text>
     <line x1="146" y1="33" x2="146" y2="53" stroke="{p.frame_outer}" stroke-opacity="0.22" stroke-width="1" />
     <text x="160" y="47" class="mono" font-size="11" fill="{p.ink_muted}" letter-spacing="1.1">00 // GITHUB PROFILE</text>
-    <text x="595" y="47" text-anchor="middle" class="mono" font-size="10.5" fill="{p.ink_muted}" letter-spacing="1.3">RUST ENGINES  ·  LOCAL AI  ·  ANDROID  ·  QUANT</text>
+    <text x="595" y="47" text-anchor="middle" class="mono" font-size="10.5" fill="{p.ink_muted}" letter-spacing="1.3">RUST ENGINES  ·  LOCAL AI  ·  ANDROID  ·  PRIVACY</text>
 
     <rect x="862" y="29" width="192" height="28" rx="14" fill="{p.pill_fill}" fill-opacity="{p.pill_op}" stroke="{p.pill_stroke}" stroke-opacity="{p.pill_stroke_op}" stroke-width="1" />
     <circle cx="880" cy="43" r="4" fill="{p.emerald}">
@@ -113,7 +113,7 @@ def _banner_svg(p: ThemePalette) -> str:
     <!-- Left Typography & Liquid Glass CLI Sheet -->
     <text x="44" y="146" class="heroTitle" font-size="52" fill="url(#{uid}_titleGrad)">Akshat Kumar Singh</text>
     <text x="46" y="184" class="sub" font-size="18.5" fill="{p.ink_secondary}">
-      Rust Engines · Local AI · Android · Quant Research · Zero Subscriptions
+      Rust Engines · Local AI · Android · Local Privacy · Zero Subscriptions
     </text>
 
     <g transform="translate(44, 210)">
@@ -143,10 +143,10 @@ def _highlights_svg(p: ThemePalette) -> str:
     metrics = [
         ("01", "4.15x", "TOKEN SAVINGS", "Antigravity Guard", p.cobalt, 136),
         ("02", "1,791/s", "MCP THROUGHPUT", "FxckMcp · 0 Deps", p.teal, 144),
-        ("03", "~3.9 MB", "RUST BINARY", "FxckStudio v2.0", "#ea580c" if p.mode == "light" else "#fb923c", 128),
-        ("04", "~629 KiB", "AFFECTIVE VM", "Erza's Heart v2.0", "#7c3aed" if p.mode == "light" else "#c084fc", 138),
+        ("03", "~3.9 MB", "RUST BINARY", "FxckStudio v2.2", "#ea580c" if p.mode == "light" else "#fb923c", 128),
+        ("04", "~629 KiB", "AFFECTIVE VM", "Erza's Heart v2.1", "#7c3aed" if p.mode == "light" else "#c084fc", 138),
         ("05", "$0 / mo", "VOICE DICTATION", "FxckFlow Android", p.emerald, 152),
-        ("06", "115", "AUDITED PAPERS", "12.2M 1m Bars", p.amber, 142),
+        ("06", "27,577+", "OSINT SITES", "FxckPrivicy Guard", p.teal, 146),
     ]
     cards = []
     for idx, (num, val, lbl, sub, color, bar_w) in enumerate(metrics):
@@ -355,31 +355,42 @@ def _all_cards(p: ThemePalette) -> dict[str, str]:
       {dots5}
     </g>'''
 
-    # 6. Trading Research Papers
-    ac6 = p.amber
-    pb6 = "#fef3c7" if p.mode == "light" else "#422006"
-    pi6 = "#92400e" if p.mode == "light" else "#fde68a"
-    vis6 = f'''    <g transform="translate(340, 26)">
-      <rect x="0" y="0" width="198" height="108" rx="14" fill="{sub_box}" fill-opacity="{sub_box_op}" stroke="{p.track_stroke}" />
-      <line x1="12" y1="72" x2="186" y2="72" stroke="{p.frame_outer}" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="3 3" />
-      <path d="M 12 72 L 36 62 L 62 76 L 90 68 L 118 86 L 150 80 L 184 94" fill="none" stroke="{p.rose}" stroke-width="1.8" opacity="0.65" />
-      <path d="M 12 72 L 38 66 L 66 56 L 94 58 L 122 42 L 154 34 L 184 20" fill="none" stroke="{p.emerald}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="220" stroke-dashoffset="220">
-        <animate attributeName="stroke-dashoffset" values="220;0;0" dur="3s" repeatCount="indefinite" />
-      </path>
-      <circle cx="184" cy="20" r="4" fill="{p.emerald}">
-        <animate attributeName="opacity" values="0.3;1;0.3" dur="1.5s" repeatCount="indefinite" />
-      </circle>
-      <text x="12" y="18" class="monoB" font-size="9" fill="{p.emerald}">AUDITED EDGE</text>
-      <text x="114" y="100" class="mono" font-size="9" fill="{p.rose}">NOISE / HYPE</text>
+    # 6. FxckPrivicy Guard
+    ac6 = p.teal
+    pb6 = "#ccfbf1" if p.mode == "light" else "#042f2e"
+    pi6 = "#115e59" if p.mode == "light" else "#5eead4"
+    vis6 = f'''    <g transform="translate(336, 26)">
+      <rect x="0" y="0" width="202" height="108" rx="14" fill="{sub_box}" fill-opacity="{sub_box_op}" stroke="{p.track_stroke}" />
+      <g transform="translate(46, 54)">
+        <circle cx="0" cy="0" r="24" fill="none" stroke="{ac6}" stroke-width="1.3" opacity="0.45">
+          <animate attributeName="r" values="18;30;18" dur="2.6s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0.7;0.1;0.7" dur="2.6s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="0" cy="0" r="22" fill="{pb6}" fill-opacity="0.7" stroke="{ac6}" stroke-width="1.5" />
+        <path d="M 0 -13 L 11 -8 V 2 C 11 9 6 14 0 16 C -6 14 -11 9 -11 2 V -8 Z" fill="none" stroke="{ac6}" stroke-width="2" stroke-linejoin="round" />
+        <path d="M -4 2 L -1 5 L 5 -2" fill="none" stroke="{p.emerald}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </g>
+      <text x="86" y="26" class="monoB" font-size="9.5" fill="{ac6}">LOCAL VAULT</text>
+      <text x="86" y="45" class="mono" font-size="9" fill="{p.ink_secondary}">27,577 SITES</text>
+      <rect x="86" y="51" width="100" height="5" rx="2.5" fill="{p.track_bg}" />
+      <rect x="86" y="51" width="88" height="5" rx="2.5" fill="{ac6}">
+        <animate attributeName="width" values="36;88;88" dur="3.0s" repeatCount="indefinite" />
+      </rect>
+      <text x="86" y="72" class="mono" font-size="9" fill="{p.ink_secondary}">1,346 BROKERS</text>
+      <rect x="86" y="78" width="100" height="5" rx="2.5" fill="{p.track_bg}" />
+      <rect x="86" y="78" width="74" height="5" rx="2.5" fill="{p.emerald}">
+        <animate attributeName="width" values="28;74;74" dur="3.4s" repeatCount="indefinite" />
+      </rect>
+      <text x="86" y="98" class="monoB" font-size="8.5" fill="{p.emerald}">0 TELEMETRY · LOCAL</text>
     </g>'''
 
     specs = [
-        ("card-fxckstudio", "FxckStudio animated card", "RUST VIDEO ENGINE · v2.0.0", "FxckStudio", "~3.9 MB binary · 32 MCP tools", "9:16 SHORTS · 48 PACKS", ac1, pb1, pi1, vis1, 26),
-        ("card-fxckflow", "FxckFlow animated card", "ANDROID VOICE AI · v1.0.0", "FxckFlow", "Rust JNI · Compose · whisper.cpp", "$0/MO · NO SUBSCRIPTION", ac2, pb2, pi2, vis2, 26),
-        ("card-fxckmcp", "FxckMcp animated card", "ZERO-DEP MCP BRIDGE · v1.0.0", "FxckMcp", "Claude · ChatGPT · Gemini -> PC", "1,791 REQ/S · 0 DEPS", ac3, pb3, pi3, vis3, 26),
-        ("card-erza-heart", "Erza's Heart animated card", "AFFECTIVE RUST ENGINE · v2.0.0", "Erza's Heart", "erza-heart + erza-ears · Rust 2024", "~629 KiB VM · LIVING STATE", ac4, pb4, pi4, vis4, 26),
-        ("card-atg", "Antigravity Token Guard animated card", "5-LAYER CACHE PIPELINE · v1.0.0", "Antigravity Token Guard", "Python stdlib · 100% Full-Res Vision", "4.15x LESS INPUT TOKENS", ac5, pb5, pi5, vis5, 22),
-        ("card-trading-papers", "Trading Research Papers animated card", "RED-TEAM QUANT AUDITS · v1.0.0", "Trading Research Papers", "CME NQ · ES · YM · GC (2018-2026)", "115 PAPERS · 12.2M BARS", ac6, pb6, pi6, vis6, 22),
+        ("card-fxckstudio", "FxckStudio animated card", "RUST VIDEO ENGINE · v2.2.0", "FxckStudio", "~3.9 MB binary · 32 MCP tools", "9:16 SHORTS · 48 PACKS", ac1, pb1, pi1, vis1, 26),
+        ("card-fxckflow", "FxckFlow animated card", "ANDROID VOICE AI · v1.1.0", "FxckFlow", "Rust JNI · Compose · whisper.cpp", "$0/MO · NO SUBSCRIPTION", ac2, pb2, pi2, vis2, 26),
+        ("card-fxckmcp", "FxckMcp animated card", "ZERO-DEP MCP BRIDGE · v1.2.0", "FxckMcp", "Claude · ChatGPT · Gemini -> PC", "1,791 REQ/S · 0 DEPS", ac3, pb3, pi3, vis3, 26),
+        ("card-erza-heart", "Erza's Heart animated card", "AFFECTIVE RUST ENGINE · v2.1.0", "Erza's Heart", "erza-heart + erza-ears · Rust 2024", "~629 KiB VM · LIVING STATE", ac4, pb4, pi4, vis4, 26),
+        ("card-atg", "Antigravity Token Guard animated card", "5-LAYER CACHE PIPELINE · v1.3.1", "Antigravity Token Guard", "Python stdlib · 100% Full-Res Vision", "4.15x LESS INPUT TOKENS", ac5, pb5, pi5, vis5, 22),
+        ("card-fxckprivicy-guard", "FxckPrivicy Guard animated card", "LOCAL PRIVACY SUITE · v0.2.0", "FxckPrivicy Guard", "Rust eframe · --json CLI · GDPR/CCPA", "27.5K SITES · 1,346 BROKERS", ac6, pb6, pi6, vis6, 24),
     ]
     return {
         stem: _card_shell(p, f"{stem}_{p.mode}", aria, eye, ttl, sub, bdg, ac, pb, pi, vis, tsz)
@@ -399,7 +410,7 @@ def _ecosystem_svg(p: ThemePalette) -> str:
         ("M 334 302 C 436 302, 454 190, 505 190", p.ice, "2.9s", "1.1s"),
         ("M 695 190 C 746 190, 764 78, 866 78", ac4, "2.7s", "1.2s"),
         ("M 695 190 L 866 190", p.cobalt, "2.2s", "1.2s"),
-        ("M 695 190 C 746 190, 764 302, 866 302", p.amber, "3.0s", "1.2s"),
+        ("M 695 190 C 746 190, 764 302, 866 302", p.teal, "3.0s", "1.2s"),
     ]
     conduit_xml = []
     for path_d, col, dur, beg in conduits:
@@ -417,7 +428,7 @@ def _ecosystem_svg(p: ThemePalette) -> str:
     right_nodes = [
         (44, "Erza's Heart", "Affective Rust Core + Music DSP", ac4),
         (156, "Token Guard", "5-Layer Pipeline · 4.15x Savings", p.cobalt),
-        (268, "Quant Papers", "115 CME Futures Red-Team Audits", p.amber),
+        (268, "FxckPrivicy Guard", "27.5K Sites · 1,346 Brokers · Local", p.teal),
     ]
 
     nodes_xml = []
@@ -455,7 +466,7 @@ def _ecosystem_svg(p: ThemePalette) -> str:
 
     <text x="184" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="{p.ink_muted}" letter-spacing="1.2">CREATE · VOICE · BRIDGE</text>
     <text x="600" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="{p.cobalt}" letter-spacing="1.4">04 // ECOSYSTEM ARCHITECTURE</text>
-    <text x="1016" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="{p.ink_muted}" letter-spacing="1.2">AFFECT · EFFICIENCY · QUANT</text>
+    <text x="1016" y="27" text-anchor="middle" class="monoB" font-size="10.5" fill="{p.ink_muted}" letter-spacing="1.2">AFFECT · EFFICIENCY · PRIVACY</text>
 
     <circle cx="600" cy="190" r="82" fill="none" stroke="{p.cobalt}" stroke-width="1.3" opacity="0.42">
       <animate attributeName="r" values="80;122;80" dur="4s" repeatCount="indefinite" />
@@ -484,13 +495,14 @@ def _ecosystem_svg(p: ThemePalette) -> str:
 
 def _terminal_svg(p: ThemePalette) -> str:
     uid = f"trm_{p.mode}"
-    w, h = 1200, 260
+    w, h = 1200, 298
     hdr_fill = "#e8f0fc" if p.mode == "light" else "#0f1932"
     rows = [
         ("node fxckmcp.js --headless", "&#10003; MCP bridge online · 1,791 req/s · 0 npm dependencies", p.ice, 0),
         ("python bin/atg.py doctor", "&#10003; 5-layer cache active · 886M -&gt; 213M tokens (4.15x savings)", p.cobalt, 1),
         ("fxckstudio serve --mcp", "&#10003; ~3.9 MB Rust binary · 32 MCP tools · 48 9:16 style packs", "#ea580c" if p.mode == "light" else "#fb923c", 2),
         ("cargo run --profile vm -p erza-heart", "&#10003; ~629 KiB affective core · continuous state + music perception", "#7c3aed" if p.mode == "light" else "#c084fc", 3),
+        ("fxckprivicy-guard --json summary", "&#10003; 27,577 sites · 1,346 data brokers · 4,017 guides · 0 telemetry", p.teal, 4),
     ]
     lines = []
     for idx, (cmd, out, col, beg) in enumerate(rows):
@@ -528,7 +540,7 @@ def _terminal_svg(p: ThemePalette) -> str:
 
 {chr(10).join(lines)}
 
-    <g transform="translate(32, 234)">
+    <g transform="translate(32, 272)">
       <text x="0" y="0" class="monoB" font-size="13.5" fill="{p.emerald}">$</text>
       <text x="20" y="0" class="mono" font-size="13.5" fill="{p.ink_muted}">ready for your next local-first build...</text>
       <rect x="358" y="-12" width="9" height="16" rx="1.5" fill="{p.cobalt}" class="cur" />

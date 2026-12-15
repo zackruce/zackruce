@@ -95,7 +95,7 @@
   </g>
 
     <!-- Left Content -->
-    <text x="24" y="36" class="monoB" font-size="10.5" fill="#c084fc" letter-spacing="1.15">AFFECTIVE RUST ENGINE · v2.0.0</text>
+    <text x="24" y="36" class="monoB" font-size="10.5" fill="#c084fc" letter-spacing="1.15">AFFECTIVE RUST ENGINE · v2.1.0</text>
     <text x="24" y="72" class="heroTitle" font-size="26" fill="#f2f7ff">Erza's Heart</text>
     <text x="24" y="98" class="mono" font-size="11.5" fill="#b4c5de">erza-heart + erza-ears · Rust 2024</text>
     <rect x="24" y="114" width="208" height="24" rx="12" fill="#2e1065" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1" />

@@ -47,7 +47,7 @@ REPO_COLORS_LIGHT: dict[str, str] = {
     "fxckflow": "#059669",
     "erza-heart": "#7c3aed",
     "fxckmcp": "#0284c7",
-    "trading-research-papers": "#d97706",
+    "fxckprivicy-guard": "#0d9488",
     "ai-readiness-audit": "#db2777",
     "zackruce": "#1d4ed8",
 }
@@ -58,14 +58,14 @@ REPO_COLORS_DARK: dict[str, str] = {
     "fxckflow": "#34d399",
     "erza-heart": "#c084fc",
     "fxckmcp": "#60a5fa",
-    "trading-research-papers": "#fbbf24",
+    "fxckprivicy-guard": "#2dd4bf",
     "ai-readiness-audit": "#f472b6",
     "zackruce": "#8ec5ff",
 }
 
 REPO_SHORT_NAMES: dict[str, str] = {
     "antigravity-token-guard": "token-guard",
-    "trading-research-papers": "trading-papers",
+    "fxckprivicy-guard": "fxguard",
     "ai-readiness-audit": "ai-audit",
 }
 

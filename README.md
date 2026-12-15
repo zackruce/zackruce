@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner.svg" />
-  <img src="assets/banner.svg" alt="Akshat Kumar Singh (@zackruce) — Rust Engines, Local AI, Android &amp; Quant Research" width="100%" />
+  <img src="assets/banner.svg" alt="Akshat Kumar Singh (@zackruce) — Rust Engines, Local AI, Android &amp; Privacy Tools" width="100%" />
 </picture>
 
 <br />
@@ -18,7 +18,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/highlights.svg" />
-  <img src="assets/highlights.svg" alt="Verified Benchmarks: 4.15x Token Savings, 1,791 req/s FxckMcp, ~3.9 MB FxckStudio, ~629 KiB Erza's Heart VM, $0/mo FxckFlow, 115 Audited Quant Papers" width="100%" />
+  <img src="assets/highlights.svg" alt="Verified Benchmarks: 4.15x Token Savings, 1,791 req/s FxckMcp, ~3.9 MB FxckStudio, ~629 KiB Erza's Heart VM, $0/mo FxckFlow, 27,577+ OSINT Sites (FxckPrivicy Guard)" width="100%" />
 </picture>
 
 <br />
@@ -35,7 +35,7 @@
 
 ---
 
-Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; operations into building **fast, local-first AI tools, compact Rust engines, Android apps, and red-team-audited quantitative research**. Everything here is engineered to run on your own hardware with **zero subscription lock-in**, real verified benchmarks, and first-class AI-agent compatibility (`AGENTS.md` + `llms.txt` in every repository).
+Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; operations into building **fast, local-first AI tools, compact Rust engines, Android apps, and zero-telemetry privacy tools**. Everything here is engineered to run on your own hardware with **zero subscription lock-in**, real verified benchmarks, and first-class AI-agent compatibility (`AGENTS.md` + `llms.txt` in every repository).
 
 ---
 
@@ -57,7 +57,7 @@ Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; opera
         <img src="https://img.shields.io/badge/MCP-32_Tools-4f46e5?style=flat-square&amp;labelColor=0b1526" alt="32 MCP Tools" />
       </p>
       <p>RickClips-style local Rust video engine for viral 9:16 YouTube Shorts &amp; Carousels. Ships a single <b>~3.9 MB</b> binary with 32 MCP tools, an OpenAI-compatible <code>/v1</code> API, 8 AI providers, and 48 clean-room style packs.</p>
-      <p><a href="https://github.com/zackruce/fxckstudio"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/fxckstudio/releases/latest">Download v2.0.0</a></p>
+      <p><a href="https://github.com/zackruce/fxckstudio"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/fxckstudio/releases/latest">Download v2.2.0</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/zackruce/fxckflow">
@@ -91,7 +91,7 @@ Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; opera
         <img src="https://img.shields.io/badge/Node.js-Zero_Deps-0284c7?style=flat-square&amp;labelColor=0b1526&amp;logo=nodedotjs&amp;logoColor=white" alt="Zero Dependencies" />
       </p>
       <p>Give Claude Web, ChatGPT, and Gemini Web safe, instant access to your PC over MCP — no CLI agent or heavy IDE required. Zero npm dependencies, folder-jailed security, dark-mode dashboard, and 24x7 headless auto-start.</p>
-      <p><a href="https://github.com/zackruce/fxckmcp"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/fxckmcp/releases/latest">Download v1.0.0</a></p>
+      <p><a href="https://github.com/zackruce/fxckmcp"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/fxckmcp/releases/latest">Download v1.2.0</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/zackruce/erza-heart">
@@ -107,7 +107,7 @@ Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; opera
         <img src="https://img.shields.io/badge/Rust-Edition_2024-7c3aed?style=flat-square&amp;labelColor=0b1526&amp;logo=rust&amp;logoColor=white" alt="Rust 2024" />
       </p>
       <p>Continuous Rust emotional state engine (<code>erza-heart</code>) &amp; musical perception pipeline (<code>erza-ears</code>) built for Muse and AI agents — giving them lived continuity, affective memory, and more natural, human-resonant answers in a <b>~629 KiB</b> VM core.</p>
-      <p><a href="https://github.com/zackruce/erza-heart"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/erza-heart/releases/latest">Download v2.0.0</a></p>
+      <p><a href="https://github.com/zackruce/erza-heart"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/erza-heart/releases/latest">Download v2.1.0</a></p>
     </td>
   </tr>
   <tr>
@@ -125,23 +125,23 @@ Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; opera
         <img src="https://img.shields.io/badge/Python-Stdlib_Only-1d4ed8?style=flat-square&amp;labelColor=0b1526&amp;logo=python&amp;logoColor=white" alt="Python Stdlib" />
       </p>
       <p>Unified 5-layer, zero-quality-loss token-saving &amp; prompt-cache pipeline for Google Antigravity (App, CLI, IDE, ACP). Cuts input tokens <b>4.15x</b> (<code>886M &rarr; 213M</code>), cuts uncached burn <b>3.75x</b>, and preserves 100% full-res Vision passthrough.</p>
-      <p><a href="https://github.com/zackruce/antigravity-token-guard"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/antigravity-token-guard/releases/latest">Download v1.0.0</a></p>
+      <p><a href="https://github.com/zackruce/antigravity-token-guard"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/antigravity-token-guard/releases/latest">Download v1.3.1</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/zackruce/trading-research-papers">
+      <a href="https://github.com/zackruce/fxckprivicy-guard">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/card-trading-papers-dark.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/card-trading-papers.svg" />
-          <img src="assets/card-trading-papers.svg" alt="Trading Research Papers — 115 Red-Team-Audited Futures Research Papers" width="100%" />
+          <source media="(prefers-color-scheme: dark)" srcset="assets/card-fxckprivicy-guard-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/card-fxckprivicy-guard.svg" />
+          <img src="assets/card-fxckprivicy-guard.svg" alt="FxckPrivicy Guard — Local-First Digital Footprint &amp; Privacy Control Suite" width="100%" />
         </picture>
       </a>
       <p>
-        <a href="https://github.com/zackruce/trading-research-papers/releases/latest"><img src="https://img.shields.io/github/v/release/zackruce/trading-research-papers?style=flat-square&amp;color=0d9488&amp;labelColor=0b1526&amp;logo=github" alt="Trading Papers Release" /></a>
-        <a href="https://github.com/zackruce/trading-research-papers/stargazers"><img src="https://img.shields.io/github/stars/zackruce/trading-research-papers?style=flat-square&amp;color=2563eb&amp;labelColor=0b1526" alt="Trading Papers Stars" /></a>
-        <img src="https://img.shields.io/badge/Data-12.2M_1m_Bars-d97706?style=flat-square&amp;labelColor=0b1526" alt="12.2M 1m Bars" />
+        <a href="https://github.com/zackruce/fxckprivicy-guard"><img src="https://img.shields.io/badge/version-v0.2.0-0d9488?style=flat-square&amp;labelColor=0b1526&amp;logo=github" alt="FxckPrivicy Guard Version" /></a>
+        <a href="https://github.com/zackruce/fxckprivicy-guard/stargazers"><img src="https://img.shields.io/github/stars/zackruce/fxckprivicy-guard?style=flat-square&amp;color=2563eb&amp;labelColor=0b1526" alt="FxckPrivicy Guard Stars" /></a>
+        <img src="https://img.shields.io/badge/Catalog-27.5K_Sites-0d9488?style=flat-square&amp;labelColor=0b1526" alt="27.5K Sites" />
       </p>
-      <p>What actually works vs. what fails in futures trading (2018–2026): <b>115 red-team-audited research papers</b> across CME NQ, ES, YM &amp; GC covering ICT, VWAP, Algovibes, daily mean reversion, and prop-firm evaluations.</p>
-      <p><a href="https://github.com/zackruce/trading-research-papers"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/trading-research-papers/releases/latest">Download v1.0.0</a></p>
+      <p>Local-first Rust desktop app (<code>eframe</code> / <code>egui</code>) &amp; <code>--json</code> CLI for digital footprint discovery. Maps accounts across <b>27,577+ sites</b>, inspects Takeout/Meta/Discord/LinkedIn archives offline, checks public breaches, and automates GDPR/CCPA/DPDP erasure across <b>1,346 data brokers</b> &amp; <b>4,017 deletion guides</b>.</p>
+      <p><a href="https://github.com/zackruce/fxckprivicy-guard"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/fxckprivicy-guard#2-minute-quickstart">Quickstart v0.2.0</a></p>
     </td>
   </tr>
 </table>
@@ -154,7 +154,7 @@ Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; opera
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/ecosystem.svg" />
-    <img src="assets/ecosystem.svg" alt="Local-First Ecosystem Architecture connecting FxckStudio, FxckFlow, FxckMcp, Erza's Heart, Antigravity Token Guard, and Trading Research Papers" width="100%" />
+    <img src="assets/ecosystem.svg" alt="Local-First Ecosystem Architecture connecting FxckStudio, FxckFlow, FxckMcp, Erza's Heart, Antigravity Token Guard, and FxckPrivicy Guard" width="100%" />
   </picture>
 </div>
 
@@ -166,7 +166,7 @@ Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; opera
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/terminal.svg" />
-    <img src="assets/terminal.svg" alt="Animated Terminal showing one-line commands for FxckMcp, Antigravity Token Guard, FxckStudio, and Erza's Heart" width="100%" />
+    <img src="assets/terminal.svg" alt="Animated Terminal showing one-line commands for FxckMcp, Antigravity Token Guard, FxckStudio, Erza's Heart, and FxckPrivicy Guard" width="100%" />
   </picture>
 </div>
 
@@ -200,7 +200,7 @@ verify the local prerequisites, run its built-in test/doctor command, and walk m
 | **Agent Bridges** | Node.js (0 deps) · Model Context Protocol (MCP) | `1,791 req/s` stress benchmark · 17/17 checks passing |
 | **Affective AI &amp; DSP** | Rust · ONNX · Audio/Music Perception | `~629 KiB` VM core · 49/49 workspace tests passing |
 | **LLM Efficiency** | Python (stdlib only) · LSP · Prompt Caching | `4.15x` fewer input tokens (`886M -> 213M`) · 38/38 tests |
-| **Quant Research** | Out-of-Sample Audits · CME Futures Data | `115` audited papers across `12.2M` 1-minute bars |
+| **Privacy &amp; OSINT** | Rust 2024 · `eframe` / `egui` · `--json` CLI | `27,577` sites · `1,346` brokers · `4,017` guides · 10/10 tests |
 
 </details>
 
@@ -211,12 +211,12 @@ verify the local prerequisites, run its built-in test/doctor command, and walk m
 
 | Repository | Stack | Latest Release | Focus |
 | :--- | :--- | :--- | :--- |
-| **[zackruce/fxckstudio](https://github.com/zackruce/fxckstudio)** | Rust · FFmpeg · MCP | [v2.0.0](https://github.com/zackruce/fxckstudio/releases/latest) | Local 9:16 Shorts &amp; Carousel video engine |
-| **[zackruce/fxckflow](https://github.com/zackruce/fxckflow)** | Rust · Kotlin · Compose | [v1.0.0](https://github.com/zackruce/fxckflow/releases/latest) | Free Android Wispr Flow alternative (APK) |
-| **[zackruce/fxckmcp](https://github.com/zackruce/fxckmcp)** | Node.js (0 deps) · MCP | [v1.0.0](https://github.com/zackruce/fxckmcp/releases/latest) | Local PC MCP bridge for Web AIs |
-| **[zackruce/erza-heart](https://github.com/zackruce/erza-heart)** | Rust 2024 · DSP · ONNX | [v2.0.0](https://github.com/zackruce/erza-heart/releases/latest) | Continuous affective &amp; music engine for AI |
-| **[zackruce/antigravity-token-guard](https://github.com/zackruce/antigravity-token-guard)** | Python (stdlib) · LSP | [v1.0.0](https://github.com/zackruce/antigravity-token-guard/releases/latest) | 4.15x token-saving pipeline for Antigravity |
-| **[zackruce/trading-research-papers](https://github.com/zackruce/trading-research-papers)** | Quant Research · Audits | [v1.0.0](https://github.com/zackruce/trading-research-papers/releases/latest) | 115 red-team futures backtest papers |
+| **[zackruce/fxckstudio](https://github.com/zackruce/fxckstudio)** | Rust · FFmpeg · MCP | [v2.2.0](https://github.com/zackruce/fxckstudio/releases/latest) | Local 9:16 Shorts &amp; Carousel video engine |
+| **[zackruce/fxckflow](https://github.com/zackruce/fxckflow)** | Rust · Kotlin · Compose | [v1.1.0](https://github.com/zackruce/fxckflow/releases/latest) | Free Android Wispr Flow alternative (APK) |
+| **[zackruce/fxckmcp](https://github.com/zackruce/fxckmcp)** | Node.js (0 deps) · MCP | [v1.2.0](https://github.com/zackruce/fxckmcp/releases/latest) | Local PC MCP bridge for Web AIs |
+| **[zackruce/erza-heart](https://github.com/zackruce/erza-heart)** | Rust 2024 · DSP · ONNX | [v2.1.0](https://github.com/zackruce/erza-heart/releases/latest) | Continuous affective &amp; music engine for AI |
+| **[zackruce/antigravity-token-guard](https://github.com/zackruce/antigravity-token-guard)** | Python (stdlib) · LSP | [v1.3.1](https://github.com/zackruce/antigravity-token-guard/releases/latest) | 4.15x token-saving pipeline for Antigravity |
+| **[zackruce/fxckprivicy-guard](https://github.com/zackruce/fxckprivicy-guard)** | Rust 2024 · egui · CLI | [v0.2.0](https://github.com/zackruce/fxckprivicy-guard#2-minute-quickstart) | Local digital footprint &amp; data-broker erasure suite |
 
 </details>
 
