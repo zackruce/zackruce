@@ -8,7 +8,8 @@
 
 <br />
 
-[![Repositories](https://img.shields.io/badge/Open_Source-6_Flagship_Repos-2563eb?style=for-the-badge&amp;labelColor=0b1526&amp;logo=github&amp;logoColor=white)](https://github.com/zackruce?tab=repositories)
+[![Total Stars](https://img.shields.io/github/stars/zackruce?style=for-the-badge&amp;label=Total_Stars&amp;color=d97706&amp;labelColor=0b1526&amp;logo=github)](https://github.com/zackruce?tab=repositories&amp;sort=stargazers)
+[![Repositories](https://img.shields.io/badge/Public_Repos-9_(6_Flagship)-2563eb?style=for-the-badge&amp;labelColor=0b1526&amp;logo=github&amp;logoColor=white)](https://github.com/zackruce?tab=repositories)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0d9488?style=for-the-badge&amp;labelColor=0b1526)](https://github.com/zackruce)
 [![AI Ready](https://img.shields.io/badge/AI_Ready-AGENTS.md_%7C_llms.txt-1d4ed8?style=for-the-badge&amp;labelColor=0b1526)](#interactive-quick-access-panels)
 [![Zero Subscriptions](https://img.shields.io/badge/Philosophy-Local--First_%C2%B7_%240_Lock--In-0284c7?style=for-the-badge&amp;labelColor=0b1526)](#ecosystem-architecture)
@@ -18,7 +19,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/highlights-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/highlights.svg" />
-  <img src="assets/highlights.svg" alt="Verified Benchmarks: 4.15x Token Savings, 1,791 req/s FxckMcp, ~3.9 MB FxckStudio, ~629 KiB Erza's Heart VM, $0/mo FxckFlow, 27,577+ OSINT Sites (FxckPrivicy Guard)" width="100%" />
+  <img src="assets/highlights.svg" alt="Verified Benchmarks: 4.15x Token Savings, 1,791 req/s FxckMcp, ~3.9 MB FxckStudio, ~663 KiB Erza's Heart VM, $0/mo FxckFlow, 27,577+ OSINT Sites (FxckPrivicy Guard)" width="100%" />
 </picture>
 
 <br />
@@ -106,7 +107,7 @@ Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; opera
         <a href="https://github.com/zackruce/erza-heart/stargazers"><img src="https://img.shields.io/github/stars/zackruce/erza-heart?style=flat-square&amp;color=2563eb&amp;labelColor=0b1526" alt="Erza's Heart Stars" /></a>
         <img src="https://img.shields.io/badge/Rust-Edition_2024-7c3aed?style=flat-square&amp;labelColor=0b1526&amp;logo=rust&amp;logoColor=white" alt="Rust 2024" />
       </p>
-      <p>Continuous Rust emotional state engine (<code>erza-heart</code>) &amp; musical perception pipeline (<code>erza-ears</code>) built for Muse and AI agents — giving them lived continuity, affective memory, and more natural, human-resonant answers in a <b>~629 KiB</b> VM core.</p>
+      <p>Continuous Rust emotional state engine (<code>erza-heart</code>) &amp; musical perception pipeline (<code>erza-ears</code>) built for Muse and AI agents — giving them lived continuity, affective memory, and more natural, human-resonant answers in a <b>~663 KiB</b> VM core.</p>
       <p><a href="https://github.com/zackruce/erza-heart"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/erza-heart/releases/latest">Download v2.1.0</a></p>
     </td>
   </tr>
@@ -195,11 +196,11 @@ verify the local prerequisites, run its built-in test/doctor command, and walk m
 
 | Area | Stack &amp; Tooling | Verified Highlight |
 | :--- | :--- | :--- |
-| **Systems &amp; Video** | Rust 2024 · FFmpeg · OpenAI `/v1` · MCP | `~3.9 MB` FxckStudio binary · 70/70 tests passing |
-| **Mobile &amp; Voice** | Kotlin · Jetpack Compose · Rust JNI · `whisper.cpp` | `$0/mo` Android dictation · 30/30 Rust tests passing |
-| **Agent Bridges** | Node.js (0 deps) · Model Context Protocol (MCP) | `1,791 req/s` stress benchmark · 17/17 checks passing |
-| **Affective AI &amp; DSP** | Rust · ONNX · Audio/Music Perception | `~629 KiB` VM core · 49/49 workspace tests passing |
-| **LLM Efficiency** | Python (stdlib only) · LSP · Prompt Caching | `4.15x` fewer input tokens (`886M -> 213M`) · 38/38 tests |
+| **Systems &amp; Video** | Rust 2024 · FFmpeg · OpenAI `/v1` · MCP | `~3.9 MB` FxckStudio binary · 77 Rust + 266 E2E checks |
+| **Mobile &amp; Voice** | Kotlin · Jetpack Compose · Rust JNI · `whisper.cpp` | `$0/mo` Android dictation · 39/39 Rust + 15/15 Android tests |
+| **Agent Bridges** | Node.js (0 deps) · Model Context Protocol (MCP) | `1,791 req/s` stress benchmark · 25/25 stress checks · 91% gzip |
+| **Affective AI &amp; DSP** | Rust · ONNX · Audio/Music Perception | `~663 KiB` VM core · 55/55 workspace tests passing |
+| **LLM Efficiency** | Python (stdlib only) · LSP · Prompt Caching | `4.15x` fewer input tokens (`886M -> 213M`) · 68/68 tests |
 | **Privacy &amp; OSINT** | Rust 2024 · `eframe` / `egui` · `--json` CLI | `27,577` sites · `1,346` brokers · `4,017` guides · 10/10 tests |
 
 </details>

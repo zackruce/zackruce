@@ -126,7 +126,7 @@ def _banner_svg(p: ThemePalette) -> str:
 
     <!-- Equalizer & Verification Strip -->
     {''.join(eq_bars)}
-    <text x="234" y="321" class="monoB" font-size="11" fill="{p.ink_muted}" letter-spacing="0.9">6 OPEN-SOURCE REPOS · MIT LICENSED · AGENTS.md + llms.txt READY</text>
+    <text x="234" y="321" class="monoB" font-size="11" fill="{p.ink_muted}" letter-spacing="0.9">9 PUBLIC REPOS · 6 FLAGSHIP · MIT LICENSED · AGENTS.md + llms.txt READY</text>
 
     <!-- Right Hero: 3D Isometric Cross-Pipes Sculpture Cluster (00 // PIPE STAGE) -->
 {render_pipe_cluster(955, 200, 96, p, uid)}
@@ -144,7 +144,7 @@ def _highlights_svg(p: ThemePalette) -> str:
         ("01", "4.15x", "TOKEN SAVINGS", "Antigravity Guard", p.cobalt, 136),
         ("02", "1,791/s", "MCP THROUGHPUT", "FxckMcp · 0 Deps", p.teal, 144),
         ("03", "~3.9 MB", "RUST BINARY", "FxckStudio v2.2", "#ea580c" if p.mode == "light" else "#fb923c", 128),
-        ("04", "~629 KiB", "AFFECTIVE VM", "Erza's Heart v2.1", "#7c3aed" if p.mode == "light" else "#c084fc", 138),
+        ("04", "~663 KiB", "AFFECTIVE VM", "Erza's Heart v2.1", "#7c3aed" if p.mode == "light" else "#c084fc", 138),
         ("05", "$0 / mo", "VOICE DICTATION", "FxckFlow Android", p.emerald, 152),
         ("06", "27,577+", "OSINT SITES", "FxckPrivicy Guard", p.teal, 146),
     ]
@@ -388,7 +388,7 @@ def _all_cards(p: ThemePalette) -> dict[str, str]:
         ("card-fxckstudio", "FxckStudio animated card", "RUST VIDEO ENGINE · v2.2.0", "FxckStudio", "~3.9 MB binary · 32 MCP tools", "9:16 SHORTS · 48 PACKS", ac1, pb1, pi1, vis1, 26),
         ("card-fxckflow", "FxckFlow animated card", "ANDROID VOICE AI · v1.1.0", "FxckFlow", "Rust JNI · Compose · whisper.cpp", "$0/MO · NO SUBSCRIPTION", ac2, pb2, pi2, vis2, 26),
         ("card-fxckmcp", "FxckMcp animated card", "ZERO-DEP MCP BRIDGE · v1.2.0", "FxckMcp", "Claude · ChatGPT · Gemini -> PC", "1,791 REQ/S · 0 DEPS", ac3, pb3, pi3, vis3, 26),
-        ("card-erza-heart", "Erza's Heart animated card", "AFFECTIVE RUST ENGINE · v2.1.0", "Erza's Heart", "erza-heart + erza-ears · Rust 2024", "~629 KiB VM · LIVING STATE", ac4, pb4, pi4, vis4, 26),
+        ("card-erza-heart", "Erza's Heart animated card", "AFFECTIVE RUST ENGINE · v2.1.0", "Erza's Heart", "erza-heart + erza-ears · Rust 2024", "~663 KiB VM · LIVING STATE", ac4, pb4, pi4, vis4, 26),
         ("card-atg", "Antigravity Token Guard animated card", "5-LAYER CACHE PIPELINE · v1.3.1", "Antigravity Token Guard", "Python stdlib · 100% Full-Res Vision", "4.15x LESS INPUT TOKENS", ac5, pb5, pi5, vis5, 22),
         ("card-fxckprivicy-guard", "FxckPrivicy Guard animated card", "LOCAL PRIVACY SUITE · v0.2.0", "FxckPrivicy Guard", "Rust eframe · --json CLI · GDPR/CCPA", "27.5K SITES · 1,346 BROKERS", ac6, pb6, pi6, vis6, 24),
     ]
@@ -501,7 +501,7 @@ def _terminal_svg(p: ThemePalette) -> str:
         ("node fxckmcp.js --headless", "&#10003; MCP bridge online · 1,791 req/s · 0 npm dependencies", p.ice, 0),
         ("python bin/atg.py doctor", "&#10003; 5-layer cache active · 886M -&gt; 213M tokens (4.15x savings)", p.cobalt, 1),
         ("fxckstudio serve --mcp", "&#10003; ~3.9 MB Rust binary · 32 MCP tools · 48 9:16 style packs", "#ea580c" if p.mode == "light" else "#fb923c", 2),
-        ("cargo run --profile vm -p erza-heart", "&#10003; ~629 KiB affective core · continuous state + music perception", "#7c3aed" if p.mode == "light" else "#c084fc", 3),
+        ("cargo run --profile vm -p erza-heart", "&#10003; ~663 KiB affective core · 55/55 tests · music DSP", "#7c3aed" if p.mode == "light" else "#c084fc", 3),
         ("fxckprivicy-guard --json summary", "&#10003; 27,577 sites · 1,346 data brokers · 4,017 guides · 0 telemetry", p.teal, 4),
     ]
     lines = []
