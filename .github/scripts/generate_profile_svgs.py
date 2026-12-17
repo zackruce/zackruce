@@ -387,7 +387,7 @@ def _all_cards(p: ThemePalette) -> dict[str, str]:
     specs = [
         ("card-fxckstudio", "FxckStudio animated card", "RUST VIDEO ENGINE · v2.2.0", "FxckStudio", "~3.9 MB binary · 32 MCP tools", "9:16 SHORTS · 48 PACKS", ac1, pb1, pi1, vis1, 26),
         ("card-fxckflow", "FxckFlow animated card", "ANDROID VOICE AI · v1.1.0", "FxckFlow", "Rust JNI · Compose · whisper.cpp", "$0/MO · NO SUBSCRIPTION", ac2, pb2, pi2, vis2, 26),
-        ("card-fxckmcp", "FxckMcp animated card", "RUST + NODE MCP BRIDGE · v2.0.1", "FxckMcp", "Claude · ChatGPT · Gemini -> PC", "36 TOOLS · 0 NPM DEPS", ac3, pb3, pi3, vis3, 26),
+        ("card-fxckmcp", "FxckMcp animated card", "RUST + NODE MCP BRIDGE · v2.0.2", "FxckMcp", "Claude · ChatGPT · Gemini -> PC", "36 TOOLS · 0 NPM DEPS", ac3, pb3, pi3, vis3, 26),
         ("card-erza-heart", "Erza's Heart animated card", "AFFECTIVE RUST ENGINE · v2.1.0", "Erza's Heart", "erza-heart + erza-ears · Rust 2024", "~663 KiB VM · LIVING STATE", ac4, pb4, pi4, vis4, 26),
         ("card-atg", "Antigravity Token Guard animated card", "5-LAYER CACHE PIPELINE · v1.3.3", "Antigravity Token Guard", "Python stdlib · 100% Full-Res Vision", "4.15x LESS INPUT TOKENS", ac5, pb5, pi5, vis5, 22),
         ("card-fxckprivicy-guard", "FxckPrivicy Guard animated card", "LOCAL PRIVACY SUITE · v0.2.0", "FxckPrivicy Guard", "Rust eframe · --json CLI · GDPR/CCPA", "27.5K SITES · 1,346 BROKERS", ac6, pb6, pi6, vis6, 24),
