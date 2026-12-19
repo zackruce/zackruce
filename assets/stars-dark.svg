@@ -181,7 +181,7 @@
       <text x="111" y="290" text-anchor="middle" class="monoB" font-size="10" fill="#4c86ff">5 STARRED REPOS</text>
 
       <rect x="202" y="272" width="154" height="28" rx="14" fill="#0f1c38" fill-opacity="0.78" stroke="#8ec5ff" stroke-opacity="0.24" stroke-width="1" />
-      <text x="279" y="290" text-anchor="middle" class="monoB" font-size="10" fill="#b4c5de">15 TOTAL FORKS</text>
+      <text x="279" y="290" text-anchor="middle" class="monoB" font-size="10" fill="#b4c5de">14 TOTAL FORKS</text>
     </g>
 
     <!-- CENTER: Architectural Star Constellation -->
@@ -260,7 +260,7 @@
       <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" begin="0.00s" repeatCount="indefinite" />
     </circle>
     <text x="16" y="12" class="disp" font-size="12.5" fill="#f2f7ff">fxckmcp</text>
-    <text x="404" y="12" text-anchor="end" class="mono" font-size="10.5" fill="#7c92b4">59% &#183; 11 forks</text>
+    <text x="404" y="12" text-anchor="end" class="mono" font-size="10.5" fill="#7c92b4">59% &#183; 10 forks</text>
     <text x="456" y="12" text-anchor="end" class="monoB" font-size="12.5" fill="#fbbf24">&#9733; 74</text>
     <rect x="0" y="20" width="456" height="8" rx="4" fill="#0c162d" stroke="#1e3156" stroke-width="0.9" />
     <rect x="0" y="20" width="456.0" height="8" rx="4" fill="url(#st_dark_bar0)">
