@@ -96,7 +96,7 @@ Hi, I'm **Akshat Kumar Singh** (`@zackruce`) — coming from finance &amp; opera
         <img src="https://img.shields.io/badge/Node.js-Zero_Deps-0284c7?style=flat-square&amp;labelColor=0b1526&amp;logo=nodedotjs&amp;logoColor=white" alt="Zero Dependencies" />
       </p>
       <p>Give Claude Web, ChatGPT, Gemini Web, and local AI clients safe, Rust-accelerated access to your PC over MCP. Zero npm dependencies, zero-crate Rust core, 36 tools, native PDF/DOCX/XLSX/images, and 24x7 headless auto-start.</p>
-      <p><a href="https://github.com/zackruce/fxckmcp"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/fxckmcp/releases/latest">Download v2.0.3</a></p>
+      <p><a href="https://github.com/zackruce/fxckmcp"><b>Explore Repo &rarr;</b></a> &nbsp;&middot;&nbsp; <a href="https://github.com/zackruce/fxckmcp/releases/latest">Download v2.0.4</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/zackruce/erza-heart">
@@ -218,7 +218,7 @@ verify the local prerequisites, run its built-in test/doctor command, and walk m
 | :--- | :--- | :--- | :--- |
 | **[zackruce/fxckstudio](https://github.com/zackruce/fxckstudio)** | Rust · FFmpeg · MCP | [v2.2.0](https://github.com/zackruce/fxckstudio/releases/latest) | Local 9:16 Shorts &amp; Carousel video engine |
 | **[zackruce/fxckflow](https://github.com/zackruce/fxckflow)** | Rust · Kotlin · Compose | [v1.1.0](https://github.com/zackruce/fxckflow/releases/latest) | Free Android Wispr Flow alternative (APK) |
-| **[zackruce/fxckmcp](https://github.com/zackruce/fxckmcp)** | Node.js (0 deps) · Rust Core · MCP | [v2.0.3](https://github.com/zackruce/fxckmcp/releases/latest) | Local PC MCP bridge for Web AIs |
+| **[zackruce/fxckmcp](https://github.com/zackruce/fxckmcp)** | Node.js (0 deps) · Rust Core · MCP | [v2.0.4](https://github.com/zackruce/fxckmcp/releases/latest) | Local PC MCP bridge for Web AIs |
 | **[zackruce/erza-heart](https://github.com/zackruce/erza-heart)** | Rust 2024 · DSP · ONNX | [v2.1.0](https://github.com/zackruce/erza-heart/releases/latest) | Continuous affective &amp; music engine for AI |
 | **[zackruce/antigravity-token-guard](https://github.com/zackruce/antigravity-token-guard)** | Python (stdlib) · LSP | [v1.3.4](https://github.com/zackruce/antigravity-token-guard/releases/latest) | 4.15x token-saving pipeline for Antigravity |
 | **[zackruce/fxckprivicy-guard](https://github.com/zackruce/fxckprivicy-guard)** | Rust 2024 · egui · CLI | [v0.2.0](https://github.com/zackruce/fxckprivicy-guard/releases/latest) | Local digital footprint &amp; data-broker erasure suite |
